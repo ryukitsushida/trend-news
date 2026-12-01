@@ -1,0 +1,1166 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01 18:19 JST",
+  "lead": "生成AI企業の安全性重視と基盤インフラの進化が、エンジニアのシステム設計判断を変える。",
+  "highlights": [
+    {
+      "category_id": "ai",
+      "category_label": "AI・LLM",
+      "reason": "AI機能の可用性と安全テスト強度のトレードオフは、自分たちが導入するAI機能の信頼性判断に直結する設計知見。",
+      "topic": {
+        "headline": "Anthropic、安全性確保のため次期AIモデルの学習開始を6週間以上延期",
+        "summary": "AnthropicのダリオCEOが次期モデルの事前学習開始を2027年1月に延期し、セキュリティ・アライメント強化を優先。同時にAI規制で盛り込むべき5原則を提案。",
+        "why_it_matters": "主要AI企業が能力競争より安全性評価・自主規制を優先する方針転換。エンジニアはAI機能の可用性と安全テスト強度のトレードオフを設計判断の際に意識する必要がある。",
+        "tags": [
+          "AI安全性",
+          "Claude",
+          "規制"
+        ],
+        "importance": 4,
+        "sources": [
+          {
+            "title": "Anthropicが次世代AIの学習を6週間以上延期＆ダリオ・アモデイCEOが「AIを安全に開発するための5大原則」を提示",
+            "url": "https://gigazine.net/news/20261201-anthropic-dario-amodei-principles/",
+            "source": "GIGAZINE"
+          },
+          {
+            "title": "AnthropicのアモデイCEO、次期モデルの事前学習を少なくとも6週間延期　暗号解読のうわさが広がる中で",
+            "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003577/",
+            "source": "ITmedia AI+"
+          }
+        ]
+      }
+    },
+    {
+      "category_id": "cloud",
+      "category_label": "クラウド・インフラ",
+      "reason": "EBSの従量課金と複数AZ対応で、今後のTerraform設計のコスト最適化とリスク管理の判断基準が変わる。",
+      "topic": {
+        "headline": "Amazon EBS、使用量に応じた課金と複数AZ対応で可用性とコスト効率が向上",
+        "summary": "EBS Adaptive Volumesは実際に保存したデータ量に課金。EBS multi-AZ volumesはデータを2つのAZ間で同期複製。AWS DRs、CloudFormation、AWS Transformが対応。",
+        "why_it_matters": "仮止めのボリュームサイズで余分に課金される運用が変わる。災害時のRP/RTOが向上しコンプライアンス要件を満たしやすくなる。",
+        "tags": [
+          "EBS",
+          "コスト削減",
+          "可用性"
+        ],
+        "importance": 4,
+        "sources": [
+          {
+            "title": "Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes",
+            "source": "AWS What's New"
+          },
+          {
+            "title": "Amazon EBS now supports multi-Availability Zone volumes",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes",
+            "source": "AWS What's New"
+          },
+          {
+            "title": "AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/",
+            "source": "AWS What's New"
+          },
+          {
+            "title": "Amazon EBS adds TRIM support for all volume types to reduce snapshot storage costs",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-trim-command-all-volume-types/",
+            "source": "AWS What's New"
+          },
+          {
+            "title": "AWS Transform now supports EBS Adaptive Volumes",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-ebs-adaptive-volumes/",
+            "source": "AWS What's New"
+          }
+        ]
+      }
+    },
+    {
+      "category_id": "security",
+      "category_label": "セキュリティ",
+      "reason": "Movable Type の脆弱性が日本国内の広範な運用環境で未パッチの可能性が高く、即座の調査と対応が必要。",
+      "topic": {
+        "headline": "Movable Type に OSコマンドインジェクション脆弱性、すでに悪用確認（CVE-2026-125615）",
+        "summary": "シックス・アパート提供の CMS「Movable Type」に OS コマンドインジェクション脆弱性が発見され、既に攻撃が観測されている。日本の複数組織・団体に影響する可能性。",
+        "why_it_matters": "Movable Type は日本企業・メディア・自治体で広く使われるため、未パッチシステムは即座に侵害リスクにさらされている。管理画面アクセスログの確認と早急なアップデートが必須。",
+        "tags": [
+          "Movable Type",
+          "RCE",
+          "CMS"
+        ],
+        "importance": 4,
+        "sources": [
+          {
+            "title": "「Movable Type」に深刻な脆弱性 - すでに攻撃も",
+            "url": "https://www.security-next.com/193580",
+            "source": "Security NEXT"
+          },
+          {
+            "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起  (公開)",
+            "url": "https://www.jpcert.or.jp/at/2026/at260036.html",
+            "source": "JPCERT/CC"
+          },
+          {
+            "title": "Movable TypeにおけるOSコマンドインジェクションの脆弱性",
+            "url": "https://jvn.jp/jp/JVN73624238/",
+            "source": "JVN"
+          },
+          {
+            "title": "「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）",
+            "url": "https://www.ipa.go.jp/security/security-alert/2026/20261201-jvn.html",
+            "source": "IPA security"
+          }
+        ]
+      }
+    },
+    {
+      "category_id": "product",
+      "category_label": "プロダクト・ビジネス",
+      "reason": "衛星ダイレクト通信が国費インフラとして2年内に実装される見込みで、クラウド接続性の仮定を更新する準備が今から必要。",
+      "topic": {
+        "headline": "楽天とAST SpaceMobileが衛星ダイレクト通信新会社、J-LEO事業開始",
+        "summary": "楽天モバイルと米AST SpaceMobileが新会社Rakuten ASTを設立。総務省の1480億円補助で衛星網構築に着手。",
+        "why_it_matters": "日本の衛星通信インフラが国費で構築される。オンプレ～エッジ環境への新しい通信選択肢が数年内に登場。クラウド設計時の接続性仮定を更新する必要が出てくる。",
+        "tags": [
+          "インフラ",
+          "衛星通信",
+          "日本"
+        ],
+        "importance": 4,
+        "sources": [
+          {
+            "title": "国費1480億円の“日本版スターリンク”始動　主導・楽天が挑む2年4カ月の大勝負",
+            "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003451/",
+            "source": "ITmedia NEWS"
+          }
+        ]
+      }
+    },
+    {
+      "category_id": "ai",
+      "category_label": "AI・LLM",
+      "reason": "マルチモーダル埋め込みモデルの標準化でRAG・検索設計の実装オプションが広がり、今後は自社カスタマイズの判断基準が変わる。",
+      "topic": {
+        "headline": "Mistralのマルチモーダル埋め込みモデル「Clipstral」がGemmaを上回る性能で登場",
+        "summary": "Mistralが11月30日、テキスト・画像・動画を処理可能な埋め込みモデル「Mistral Multimodal Embed(Clipstral)」をオープンウェイトで無償公開。検索システムなど用途が広がる。",
+        "why_it_matters": "検索インデックスやRAG、推奨システムで複数形式データを扱う場合、マルチモーダル埋め込みモデルは今後の標準。オープンウェイト選択肢が増えれば自社での実装・カスタマイズの選択肢が広がる。",
+        "tags": [
+          "埋め込みモデル",
+          "マルチモーダルAI",
+          "オープンソース"
+        ],
+        "importance": 3,
+        "sources": [
+          {
+            "title": "GoogleのEmbeddingGemma 2より高性能な埋め込みモデル「Clipstral」が登場、テキスト・画像・動画を処理可能で検索システムなどに有用",
+            "url": "https://gigazine.net/news/20261201-clipstral-mistral-multimodal-embed/",
+            "source": "GIGAZINE"
+          }
+        ]
+      }
+    }
+  ],
+  "deep_dive": {
+    "category_id": "dev",
+    "category_label": "開発・エンジニアリング",
+    "headline": "AWS、形式検証でバグを数学的に証明「Project C2」発表",
+    "sources": [
+      {
+        "title": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
+        "url": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
+        "source": "Publickey"
+      }
+    ],
+    "background": "従来のテストやコード検査は実行を通じて動作を確認する帰納的アプローチです。しかしAIが数学的な形式言語（Lean）でコードの論理を記述することで、あらゆる条件下での正確性を演繹的に証明できるようになった。エンジニアが書いたコードもLLMが生成したコードも、同じ数学的厳密性で扱える基盤が登場したことで、「何を信頼するか」の定義が変わる転機。",
+    "concepts": [
+      {
+        "term": "形式検証（Formal Verification）",
+        "explanation": "コードの動作を数学的に証明する手法。すべてのパターンを理論的に網羅し、バグが存在しないことを保証する。"
+      },
+      {
+        "term": "Lean（証明言語）",
+        "explanation": "数学的な命題を厳密に表現・検証するための形式言語。Leanコードを書くことで、論理的に正しいプログラムを構築できる。"
+      },
+      {
+        "term": "AIエージェント×形式検証の組み合わせ",
+        "explanation": "LLMが仕様とコードから自動的にLeanコードを生成し、AIが人間には見落としやすい稀なバグのパターンまで検証する。"
+      }
+    ],
+    "for_you": "AWSインフラ構築やPythonスクリプトを書く際、テストケースに漏れがあって本番で稀なバグが出るリスクは常にあります。Project C2は、「Terraformで記述したインフラ設定」や「データ処理パイプライン」をLeanで形式検証すれば、条件分岐やエッジケースを数学的に網羅できる可能性を示しています。今後、CLI/SDKの形で自分のコードを自動検証する選択肢が出ると、単にテストを増やすのではなく「検証戦略そのものの設計判断」が必要になります。",
+    "try_this": "手元のPythonスクリプト1つ（例：ログ処理、データ変換）を選び、仕様をシンプルに箇条書きにまとめてください。その上で、現在のテストケースをリストアップしてみる。漏れているエッジケース（ゼロ値、空配列、タイムアウト等）があれば、それが形式検証であれば自動的に検出されることを意識する。来年Project C2相当のツールが使えるなら、どの関数・ロジックから試してみたいか、今のうちに検証すべき部分を特定しておくと、導入時の判断が早くなります。",
+    "questions": []
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI・LLM",
+      "overview": "マルチモーダル埋め込みモデルの新登場、ニュース統合AIの展開、AIの安全性を巡る方針転換が相次ぐ。生産現場とビジネスプロセスのAI化でも具体的な成果が報告される。",
+      "topics": [
+        {
+          "headline": "Mistralのマルチモーダル埋め込みモデル「Clipstral」がGemmaを上回る性能で登場",
+          "summary": "Mistralが11月30日、テキスト・画像・動画を処理可能な埋め込みモデル「Mistral Multimodal Embed(Clipstral)」をオープンウェイトで無償公開。検索システムなど用途が広がる。",
+          "why_it_matters": "検索インデックスやRAG、推奨システムで複数形式データを扱う場合、マルチモーダル埋め込みモデルは今後の標準。オープンウェイト選択肢が増えれば自社での実装・カスタマイズの選択肢が広がる。",
+          "tags": [
+            "埋め込みモデル",
+            "マルチモーダルAI",
+            "オープンソース"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "GoogleのEmbeddingGemma 2より高性能な埋め込みモデル「Clipstral」が登場、テキスト・画像・動画を処理可能で検索システムなどに有用",
+              "url": "https://gigazine.net/news/20261201-clipstral-mistral-multimodal-embed/",
+              "source": "GIGAZINE"
+            }
+          ]
+        },
+        {
+          "headline": "Apple、ニュースサイト複数社と提携しSiri AIの応答に報道を統合",
+          "summary": "AppleはSiri AIの応答にニュースコンテンツを含める商業パートナーシップをAP通信、CNN、BBCなど複数の報道機関と締結。回答には参照元リンクが表示される。日本の報道機関は現在未含。",
+          "why_it_matters": "AIアシスタントへのニュースコンテンツ提供は、メディアと生成AI企業の協業モデルの浸透を示す。読者のAI利用シーンでクレジット・リンク表示の重要性が高まる。",
+          "tags": [
+            "Siri",
+            "生成AI",
+            "メディア"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "title": "Appleがニュースサイトや報道機関と提携し情報源へのリンク付きでSiri AIの応答に各社の報道を統合へ",
+              "url": "https://gigazine.net/news/20261201-apple-news-siri/",
+              "source": "GIGAZINE"
+            },
+            {
+              "title": "Apple、「Siri AI」のニュース回答強化で報道機関と商業契約　BBCやAP通信など",
+              "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003582/",
+              "source": "ITmedia AI+"
+            }
+          ]
+        },
+        {
+          "headline": "Anthropic、安全性確保のため次期AIモデルの学習開始を6週間以上延期",
+          "summary": "AnthropicのダリオCEOが次期モデルの事前学習開始を2027年1月に延期し、セキュリティ・アライメント強化を優先。同時にAI規制で盛り込むべき5原則を提案。",
+          "why_it_matters": "主要AI企業が能力競争より安全性評価・自主規制を優先する方針転換。エンジニアはAI機能の可用性と安全テスト強度のトレードオフを設計判断の際に意識する必要がある。",
+          "tags": [
+            "AI安全性",
+            "Claude",
+            "規制"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "Anthropicが次世代AIの学習を6週間以上延期＆ダリオ・アモデイCEOが「AIを安全に開発するための5大原則」を提示",
+              "url": "https://gigazine.net/news/20261201-anthropic-dario-amodei-principles/",
+              "source": "GIGAZINE"
+            },
+            {
+              "title": "AnthropicのアモデイCEO、次期モデルの事前学習を少なくとも6週間延期　暗号解読のうわさが広がる中で",
+              "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003577/",
+              "source": "ITmedia AI+"
+            }
+          ]
+        },
+        {
+          "headline": "日立、構造化データと生成AIを融合した製造ナレッジプラットフォームで工数50％削減",
+          "summary": "日立製作所が「HMAX Industry設計製造ナレッジプラットフォーム」の提供を開始。部門ごとに分散した知識を統一オントロジーと生成AIで一元管理。実証では検索時間が月14時間削減。",
+          "why_it_matters": "ナレッジ管理にAIを導入する実装例。大規模エンタープライズのデータ統合とAI活用の具体的効果が量化されることで、類似ユースケースのTCO検討が現実的になる。",
+          "tags": [
+            "エンタープライズAI",
+            "ナレッジ管理",
+            "生産"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
+              "url": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html",
+              "source": "ITmedia AI+"
+            }
+          ]
+        },
+        {
+          "headline": "ロッテ、事業部門主導の内製AIエージェント6個で業務プロセス再構築、現場データ活用が加速",
+          "summary": "ロッテが研究部門で本業に充てられる時間が2割に落ち込んでいた状況を、AIエージェント6個による業務再設計で改善。ICT主導ではなく事業部門が主導する内製開発モデルを採用。",
+          "why_it_matters": "AIエージェント導入で部門ごとの調整・事務負担が大幅削減される実例。業務設計の再考や自動化優先順位の判断基準が、今後AIエージェント時代の組織効率化の鍵になる。",
+          "tags": [
+            "AIエージェント",
+            "内製開発",
+            "業務効率化"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "ロッテが挑む「AI駆動型変革」　現場主導の内製開発を共通基盤の改善につなぐ設計論",
+              "url": "https://kn.itmedia.co.jp/kn/article/2612/01/2000003567/",
+              "source": "ITmedia AI+"
+            }
+          ]
+        }
+      ],
+      "quick_hits": [
+        {
+          "title": "AIモデル検閲解除ツール「Heretic」の開発者が自宅で死亡しているのが発見される",
+          "url": "https://gigazine.net/news/20261201-heretic-developer-found-inside-locked-room/",
+          "source": "はてブ テクノロジー",
+          "popularity": "32 users",
+          "note": "AIモデル検閲解除ツール「Heretic」開発者フィリップ・ワイドマン氏がインドで自宅で死亡発見（詳細不明）"
+        },
+        {
+          "title": "デジ庁のAI「源内」がまさかの擬人化　「メロい」「漫画出している場合じゃない」など賛否　「ネギま！」作者の政務官が描き下ろし",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003576/",
+          "source": "ITmedia AI+",
+          "note": "デジタル庁の政府職員向けAI「源内」が「ネギま！」作者・政務官の漫画で擬人化される"
+        },
+        {
+          "title": "AIも歓迎「星新一賞」終了　最終回の応募、3割増の2725編　創設14年で「役割果たした」",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003593/",
+          "source": "ITmedia AI+",
+          "note": "星新一賞が創設14年で終了、最終回応募は3割増の2725編、AIを活用した作品応募が増加傾向"
+        },
+        {
+          "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+          "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+          "source": "TechCrunch",
+          "note": "OpenAIの最新モデル、1808年の匿名素描本の著者である不明なフランス貴族を特定、暗号解読能力を実証"
+        }
+      ],
+      "ok": true,
+      "error": null,
+      "article_count": 67,
+      "dropped_topics": 0,
+      "truncated": false,
+      "unverified_numbers": []
+    },
+    {
+      "id": "security",
+      "label": "セキュリティ",
+      "overview": "脆弱性の悪用が活発化し、Movable Type・WP Rocket・Cacti・Rejetto HFS など複数製品が標的に。日本の漏洩事件も相次ぎ、JERA・IIJ・食べチョクなど大型案件が発覚。ポスト量子暗号の理論的攻撃についても議論が起きている。",
+      "topics": [
+        {
+          "headline": "Movable Type に OSコマンドインジェクション脆弱性、すでに悪用確認（CVE-2026-125615）",
+          "summary": "シックス・アパート提供の CMS「Movable Type」に OS コマンドインジェクション脆弱性が発見され、既に攻撃が観測されている。日本の複数組織・団体に影響する可能性。",
+          "why_it_matters": "Movable Type は日本企業・メディア・自治体で広く使われるため、未パッチシステムは即座に侵害リスクにさらされている。管理画面アクセスログの確認と早急なアップデートが必須。",
+          "tags": [
+            "Movable Type",
+            "RCE",
+            "CMS"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "「Movable Type」に深刻な脆弱性 - すでに攻撃も",
+              "url": "https://www.security-next.com/193580",
+              "source": "Security NEXT"
+            },
+            {
+              "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起  (公開)",
+              "url": "https://www.jpcert.or.jp/at/2026/at260036.html",
+              "source": "JPCERT/CC"
+            },
+            {
+              "title": "Movable TypeにおけるOSコマンドインジェクションの脆弱性",
+              "url": "https://jvn.jp/jp/JVN73624238/",
+              "source": "JVN"
+            },
+            {
+              "title": "「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）",
+              "url": "https://www.ipa.go.jp/security/security-alert/2026/20261201-jvn.html",
+              "source": "IPA security"
+            }
+          ]
+        },
+        {
+          "headline": "WordPress WP Rocket プラグインの認証不要 RCE 脆弱性が悪用中（CVE-2026-125812）",
+          "summary": "WP Rocket キャッシング プラグインの CVSS 9.8 の脆弱性を攻撃者が実際に悪用。全バージョンに影響し、認証なしで任意の PHP コード実行が可能。",
+          "why_it_matters": "WP Rocket は数百万の WordPress サイトで利用されており、あなたが運営・クライアント支援しているサイトが対象の可能性が高い。早急なアップデート確認と定期的なセキュリティ監査が重要。",
+          "tags": [
+            "WordPress",
+            "RCE",
+            "プラグイン"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+              "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+              "source": "The Hacker News"
+            },
+            {
+              "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+              "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+              "source": "BleepingComputer"
+            }
+          ]
+        },
+        {
+          "headline": "Cacti ネットワーク監視ツールの SQL インジェクション脆弱性が悪用中（CVE-2024-4HTTP2SHELL）",
+          "summary": "Cacti Group 開発のオープンソース監視ツールに、認証不要でサーバー上でコマンド実行が可能な SQL インジェクション脆弱性が見つかり、既に攻撃試行が観測されている。",
+          "why_it_matters": "Cacti はネットワーク管理基盤として多くの組織が内部ネットワークに配置しており、侵害されると内部横展開の踏み台になる危険が高い。ファイアウォール遮断ルール確認・アップデート適用を急ぐべき。",
+          "tags": [
+            "Cacti",
+            "SQLi",
+            "RCE"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "ネットワーク監視ツール「Cacti」に脆弱性 - 攻撃試行も観測",
+              "url": "https://www.security-next.com/193556",
+              "source": "Security NEXT"
+            },
+            {
+              "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+              "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+              "source": "SecurityWeek"
+            }
+          ]
+        },
+        {
+          "headline": "Rejetto HFS と TYPO3 CMS の脆弱性が CISA KEV に追加、悪用確認済み",
+          "summary": "米 CISA が Rejetto HTTP File Server (HFS) と TYPO3 CMS の脆弱性 2 件を Known Exploited Vulnerabilities (KEV) カタログに追加。既に攻撃で悪用されている。",
+          "why_it_matters": "CISA KEV 登録は「実際の攻撃で悪用されている」という確実な信号。該当製品を使用している場合は、即座にパッチ情報を確認し対応優先度を上げるべき。",
+          "tags": [
+            "CISA KEV",
+            "RCE",
+            "情報漏洩"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+              "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+              "source": "The Hacker News"
+            },
+            {
+              "title": "米当局、「Rejetto HFS」「TYPO3 CMS」の脆弱性悪用に注意喚起",
+              "url": "https://www.security-next.com/193550",
+              "source": "Security NEXT"
+            },
+            {
+              "title": "CVE-2026-125160: TYPO3 CMS Information Disclosure Vulnerability",
+              "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+              "source": "CISA KEV",
+              "popularity": "悪用確認済"
+            },
+            {
+              "title": "CVE-2026-61500: Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+              "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+              "source": "CISA KEV",
+              "popularity": "悪用確認済"
+            }
+          ]
+        },
+        {
+          "headline": "Linux カーネルの USB デバイス脆弱性「USB2Shell」、ログイン不要で root 権限取得可能",
+          "summary": "Drivesec の研究者が、ログイン・マウント・クリック一切不要で、悪意ある USB デバイスからパッチ適用前の Linux マシンで攻撃者のコマンドを root 権限で実行できる脆弱性「USB2Shell」を公開。",
+          "why_it_matters": "物理アクセス可能な環境（オフィス・データセンター内）でのリスク。開発マシン・テスト環境・USB ポート開放状況を棚卸し、必要に応じてファームウェア更新やアクセス制限を検討すべき。",
+          "tags": [
+            "Linux",
+            "USB",
+            "権限昇格"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+              "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+              "source": "The Hacker News"
+            },
+            {
+              "title": "Usb2shell: Root on Linux from a USB Plug-In",
+              "url": "https://usb2shell.com/",
+              "source": "Hacker News",
+              "popularity": "257 points"
+            }
+          ]
+        },
+        {
+          "headline": "Canada 防衛輸出許可システムがブリーチ、AI ツール活用の不正アクセス疑い",
+          "summary": "Global Affairs Canada が管轄する軍事・戦略物資の輸出許可申請システムが、数週間にわたって不正アクセスを受けた。政府は AI 機能を備えたツール利用の可能性を指摘。",
+          "why_it_matters": "政府の重要システムが AI を活用した攻撃で侵害される実例。クラウド基盤・認証強化・ネットワークセグメンテーション設計の際に、高度な脅威シナリオを想定する参考になる。",
+          "tags": [
+            "政府システム",
+            "AI 活用攻撃",
+            "輸出許可"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+              "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+              "source": "The Hacker News"
+            }
+          ]
+        },
+        {
+          "headline": "College Board（SAT・AP 試験実施機関）がブリーチ、AI ツール利用の攻撃で確認",
+          "summary": "アメリカの大学入試・AP 試験を運営する College Board がサイバー攻撃を受け、アカウント生成・返済援助申請システムにアクセスされ、一部ユーザーでパスワードリセットが実行された。攻撃に「高度な AI ツール」が使用された。",
+          "why_it_matters": "大規模教育プラットフォームの金融・個人情報システムが AI 活用攻撃で侵害。教育機関・SaaS 提供者は多要素認証・異常検知ログの整備や侵入後の検知体制の強化が急務。",
+          "tags": [
+            "教育機関",
+            "AI 活用攻撃",
+            "個人情報"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+              "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+              "source": "SecurityWeek"
+            },
+            {
+              "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+              "url": "https://therecord.media/cyberattack-college-board-ai",
+              "source": "The Record"
+            }
+          ]
+        }
+      ],
+      "quick_hits": [
+        {
+          "title": "Azerbaijani civil society figures targeted with novel Windows malware made for spying",
+          "url": "https://therecord.media/azerbaijan-civil-society-windows-malware-spyware-capabilities",
+          "source": "The Record",
+          "note": "アゼルバイジャンの政治活動家がスピアフィッシング経由で Windows マルウェアの標的に。"
+        },
+        {
+          "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+          "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+          "source": "BleepingComputer",
+          "note": "Xerox 製プリンタの QR コード（期限切れドメイン）がアダルトコンテンツ表示、交換対応へ。"
+        },
+        {
+          "title": "日本版DBS、システム開発し直し　改修断念、本格稼働は1年程度後ろ倒し　脆弱性受け",
+          "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003586/",
+          "source": "はてブ テクノロジー",
+          "popularity": "29 users",
+          "note": "日本版 DBS（性犯罪歴確認制度）システムに脆弱性、開発し直し——本格稼働は 2028 年 4 月へ延期。"
+        },
+        {
+          "title": "「ロリポップ!」漏えい、なぜパスワードを平文保存？　GMOペパボに聞いてみたけれど……",
+          "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003585/",
+          "source": "ITmedia NEWS",
+          "note": "GMO ペパボ「ロリポップ!」漏洩、パスワード 12 万件超が平文保存していた問題。"
+        },
+        {
+          "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+          "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+          "source": "The Hacker News",
+          "note": "AI モデルの重みに隠蔽マルウェアを挿入する「Weight2Shell」攻撃技法。"
+        },
+        {
+          "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+          "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+          "source": "The Hacker News",
+          "note": "Android TV ボックスを乗っ取る「GreedyRat」ボットネット、帯域幅販売で現金化。"
+        },
+        {
+          "title": "通販サイトに不正アクセス、個人情報流出のおそれ - 六花亭",
+          "url": "https://www.security-next.com/193155",
+          "source": "Security NEXT",
+          "note": "六花亭オンラインショップが不正アクセス、個人情報流出の可能性。"
+        },
+        {
+          "title": "NVIDIA、「Jetson Linux」「IGX OS」の複数脆弱性に対処",
+          "url": "https://www.security-next.com/193520",
+          "source": "Security NEXT",
+          "note": "NVIDIA Jetson Linux・IGX OS に複数脆弱性、パッチ公開。"
+        }
+      ],
+      "ok": true,
+      "error": null,
+      "article_count": 74,
+      "dropped_topics": 0,
+      "truncated": false,
+      "unverified_numbers": [
+        "12 万"
+      ]
+    },
+    {
+      "id": "cloud",
+      "label": "クラウド・インフラ",
+      "overview": "AWSとGoogle Cloudが相次ぐ開発・運用ツール刷新。ストレージ課金やディザスタリカバリーの改善で、エンジニアのコスト最適化と災害対応能力が実装レベルで強化される。",
+      "topics": [
+        {
+          "headline": "Amazon EBS、使用量に応じた課金と複数AZ対応で可用性とコスト効率が向上",
+          "summary": "EBS Adaptive Volumesは実際に保存したデータ量に課金。EBS multi-AZ volumesはデータを2つのAZ間で同期複製。AWS DRs、CloudFormation、AWS Transformが対応。",
+          "why_it_matters": "仮止めのボリュームサイズで余分に課金される運用が変わる。災害時のRP/RTOが向上しコンプライアンス要件を満たしやすくなる。",
+          "tags": [
+            "EBS",
+            "コスト削減",
+            "可用性"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes",
+              "source": "AWS What's New"
+            },
+            {
+              "title": "Amazon EBS now supports multi-Availability Zone volumes",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes",
+              "source": "AWS What's New"
+            },
+            {
+              "title": "AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/",
+              "source": "AWS What's New"
+            },
+            {
+              "title": "Amazon EBS adds TRIM support for all volume types to reduce snapshot storage costs",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-trim-command-all-volume-types/",
+              "source": "AWS What's New"
+            },
+            {
+              "title": "AWS Transform now supports EBS Adaptive Volumes",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-ebs-adaptive-volumes/",
+              "source": "AWS What's New"
+            }
+          ]
+        },
+        {
+          "headline": "AWS Amplify、コード・ホスティング・DB・認証が統合され1分で本番デプロイ",
+          "summary": "Amplifyがホスティング、PostgreSQL DB、認証、自動生成Data APIを一つのサービスで提供。Next.jsを含むフレームワーク対応で、コードから本番URLまで1分以内に展開可能。",
+          "why_it_matters": "エンジニアが開発時間を短縮できる。Terraformで管理するサービス群を減らし運用複雑さを低減できる。",
+          "tags": [
+            "Amplify",
+            "開発効率",
+            "フルスタック"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "AWS builds new paths from idea to app for developers",
+              "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+              "source": "AWS News Blog"
+            },
+            {
+              "title": "Reintroducing AWS Amplify for web apps that go live in under a minute",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/",
+              "source": "AWS What's New"
+            }
+          ]
+        },
+        {
+          "headline": "AWS Interconnect - last mile がAT&Tとの連携で一般提供、オンプレからクラウドへの接続を簡素化",
+          "summary": "データセンター、支社、コロケーション施設からAWSへの接続をAT&Tのネットワーク経由で提供。マネージドな専用接続で可用性・セキュリティ強化。",
+          "why_it_matters": "オンプレ資産とAWS間の接続設計が簡単に。ハイブリッド環境構築時のネットワーク引き込みコストと手間が削減される。",
+          "tags": [
+            "ネットワーク",
+            "ハイブリッド",
+            "接続"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "AWS Interconnect - last mile is now generally available with AT&T",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
+              "source": "AWS What's New"
+            }
+          ]
+        },
+        {
+          "headline": "CloudFormation・CDKに88個の新規プロアクティブコントロール、デプロイ時の誤設定防止が自動化",
+          "summary": "データ保護とビジネス継続性にかかる88個のAWS管理プロアクティブコントロールを追加。開発者とAIエージェントがCloudFormation・CDK経由で誤設定を事前に防止。",
+          "why_it_matters": "Infrastructure as Codeの設計段階でセキュリティ・可用性ポリシーを自動チェック。査察段階でのやり直しリスクが減る。",
+          "tags": [
+            "CloudFormation",
+            "CDK",
+            "セキュリティ"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
+              "source": "AWS What's New"
+            }
+          ]
+        },
+        {
+          "headline": "CNCF、KubeRayをサンドボックスプロジェクトに採択—Kubernetes上でRayワークロードを標準化",
+          "summary": "KubeRayはKubernetesリソースでRayクラスタ、バッチジョブ、サービングワークロードを管理するOperator。CNCFガバナンス下で安定性確保。",
+          "why_it_matters": "分散機械学習・LLMサービング基盤がKubernetesエコシステムに正式統合。GKE・EKSで一貫した運用が可能になる。",
+          "tags": [
+            "Kubernetes",
+            "Ray",
+            "分散ML"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "CNCF Accepts KubeRay as a Sandbox Project",
+              "url": "https://www.infoq.com/news/2026/11/kuberay-cncf-sandbox/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+              "source": "InfoQ"
+            }
+          ]
+        }
+      ],
+      "quick_hits": [
+        {
+          "title": "Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents",
+          "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/",
+          "source": "Google Cloud Blog",
+          "note": "Google Cloud ADK/BigQuery用のNL2SQLデータエージェント向けカスタム評価指標設計ガイド"
+        },
+        {
+          "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+          "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+          "source": "Ars Technica",
+          "note": "VMware移行がIT運用コスト40%削減を実現（事例）"
+        },
+        {
+          "title": "Cloud CISO Perspectives: Security Summit 2026: A CISO's guide to machine-speed defense",
+          "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-security-summit-ciso-guide-machine-speed-defense/",
+          "source": "Google Cloud Blog",
+          "note": "CISO向けセキュリティサミット2026ガイド・機械速度防御の勧告"
+        },
+        {
+          "title": "Ray-Kubernetes observability: Comprehensive logs, events, and TPU traces for Ray on GKE",
+          "url": "https://cloud.google.com/blog/products/containers-kubernetes/ray-on-gke-observability-logs-events-and-tpu-traces/",
+          "source": "Google Cloud Blog",
+          "note": "Ray on GKEの分散ジョブ障害時にログ・イベント・TPUトレース一元化で根因分析を高速化"
+        }
+      ],
+      "ok": true,
+      "error": null,
+      "article_count": 16,
+      "dropped_topics": 0,
+      "truncated": false,
+      "unverified_numbers": []
+    },
+    {
+      "id": "dev",
+      "label": "開発・エンジニアリング",
+      "overview": "数学的に厳密なコード検証、AI時代の認証基盤設計、AIエージェント向けE2E自動テストなど、AI活用が開発プロセスの信頼性・設計に浸透し始めた。GitHub/npmのセキュリティ変更、Java・Next.js・Rocのエコシステム進化も継続。",
+      "topics": [
+        {
+          "headline": "AWS、形式検証でバグを数学的に証明「Project C2」発表",
+          "summary": "AIエージェントがコードから論理的に検証可能なLeanコードを生成し、従来は発見困難な稀なバグも修正可能にする新プロジェクト。数学的論理による厳密なデバッグを実現。",
+          "why_it_matters": "エンジニアが書いたコードもAI生成コードも同じ厳密性で検証する基盤の出現。信頼すべきコードが何かの定義が変わり、検証戦略の設計判断が求められる。",
+          "tags": [
+            "形式検証",
+            "AI",
+            "AWS"
+          ],
+          "importance": 5,
+          "sources": [
+            {
+              "title": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
+              "url": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
+              "source": "Publickey"
+            }
+          ]
+        },
+        {
+          "headline": "マルチプロダクト環境で人とAIエージェント混在時の認証基盤設計",
+          "summary": "複数プロダクト展開時に、人間ユーザーとAIエージェント両方が共存する認証・認可の責務と実装パターンを実例解説。",
+          "why_it_matters": "AIエージェント導入を検討するなら、認証基盤の設計段階からエージェントを想定する必要が出ている。既存SSOでは対応できない要件を先行事例から学べる。",
+          "tags": [
+            "認証基盤",
+            "AIエージェント",
+            "マルチプロダクト"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "マルチプロダクト SaaS における認証基盤の立ち上げ 〜人と AI エージェントが混在する環境で基盤が担う責務〜",
+              "url": "https://speakerdeck.com/dada4386/loglass-multi-product-auth-platform-ai-agent",
+              "source": "はてブ テクノロジー",
+              "popularity": "11 users"
+            }
+          ]
+        },
+        {
+          "headline": "AIエージェント時代のE2E自動テストフレームワーク「e2e」",
+          "summary": "AIエージェント導入環境に対応したEnd-to-End自動テストの実装手法・フレームワーク解説。",
+          "why_it_matters": "AIエージェントが業務タスクを自動実行する時代に、E2E テストの設計思想が変わる。自分たちのテスト設計にどう取り込むか検討の時期。",
+          "tags": [
+            "E2E テスト",
+            "AIエージェント",
+            "テスト自動化"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
+              "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
+              "source": "Zenn トレンド",
+              "popularity": "28 いいね"
+            }
+          ]
+        },
+        {
+          "headline": "GitHub、OAuth リダイレクト URI の フラグメント廃止を2月1日施行",
+          "summary": "2027年2月1日からGitHub OAuth認可でURL フラグメント含みリダイレクト URI は拒否。対象アプリは現在コールバックURL を修正する必要。",
+          "why_it_matters": "OAuth統合アプリを開発・運用している場合は必ず対応が必要。期限までにテストし本番デプロイを計画する。",
+          "tags": [
+            "GitHub",
+            "OAuth",
+            "セキュリティ"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+              "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+              "source": "GitHub Changelog"
+            }
+          ]
+        },
+        {
+          "headline": "GitHub Copilot for JetBrains 更新、自動化機能と複数モデル対応",
+          "summary": "GitHub Copilot for JetBrainsがコード自動実行・複数AIモデル選択・変更レビュー拡大など、UI改善と信頼性向上を実施。",
+          "why_it_matters": "JetBrains IDE ユーザーなら最新Copilot の新機能(自動化、モデル選択など)を試し、開発効率への実際の効果を検証する価値がある。",
+          "tags": [
+            "GitHub Copilot",
+            "JetBrains",
+            "IDE"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "Automation and more in GitHub Copilot for JetBrains",
+              "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+              "source": "GitHub Changelog"
+            }
+          ]
+        }
+      ],
+      "quick_hits": [
+        {
+          "title": "How can you trust your code when you didn’t write it?",
+          "url": "https://stackoverflow.blog/2026/12/01/trust-your-code-when-you-didn-t-write-it/",
+          "source": "Stack Overflow Blog",
+          "note": "AI生成コード・他人のコード信頼性を検証する「ソフトウェアファクトリ」の設計パターン聞き手。"
+        },
+        {
+          "title": "正確すぎて正しくない ― 完璧なレトロゲームエミュレーターが作れない理由 - iimon TECH BLOG",
+          "url": "https://tech.iimon.co.jp/entry/2026/12/01",
+          "source": "はてブ テクノロジー",
+          "popularity": "8 users",
+          "note": "レトロゲーム・エミュレータは完璧に再現不可能な理由—精密さと正確性のパラドックス。"
+        },
+        {
+          "title": "開発組織のコミュニケーション設計",
+          "url": "https://zenn.dev/levtech/articles/e4ac67a467ca40",
+          "source": "Zenn トレンド",
+          "popularity": "28 いいね",
+          "note": "開発組織のコミュニケーション設計、AIエージェント時代の実践知。"
+        },
+        {
+          "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
+          "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
+          "source": "Zenn トレンド",
+          "popularity": "27 いいね",
+          "note": "Claude Code のような LLM ツールの判断精度を高める実装パターン—推奨付き確認と事後検証。"
+        }
+      ],
+      "ok": true,
+      "error": null,
+      "article_count": 27,
+      "dropped_topics": 0,
+      "truncated": false,
+      "unverified_numbers": []
+    },
+    {
+      "id": "product",
+      "label": "プロダクト・ビジネス",
+      "overview": "AI企業の大型調達が相次ぐ一方、既存サービス企業の経営問題が浮上。国家プロジェクトの衛星通信事業が始動。",
+      "topics": [
+        {
+          "headline": "Aries Global、General Catalystから5億ドルの非希薄化資金調達",
+          "summary": "ソフトウェア企業買収・AI改造のAries Globalが、General Catalystから$500Mの非希薄化資金を獲得。大型買収案件への展開を加速する。",
+          "why_it_matters": "M&A型のAI導入ビジネスモデルが主流資本から大規模投資を得た。エンタープライズAI適用の新しい経路として、既存SaaS再構築の手法が業界標準化する可能性を示唆。",
+          "tags": [
+            "AI",
+            "M&A",
+            "SaaS"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+              "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+              "source": "TechCrunch"
+            }
+          ]
+        },
+        {
+          "headline": "楽天とAST SpaceMobileが衛星ダイレクト通信新会社、J-LEO事業開始",
+          "summary": "楽天モバイルと米AST SpaceMobileが新会社Rakuten ASTを設立。総務省の1480億円補助で衛星網構築に着手。",
+          "why_it_matters": "日本の衛星通信インフラが国費で構築される。オンプレ～エッジ環境への新しい通信選択肢が数年内に登場。クラウド設計時の接続性仮定を更新する必要が出てくる。",
+          "tags": [
+            "インフラ",
+            "衛星通信",
+            "日本"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "国費1480億円の“日本版スターリンク”始動　主導・楽天が挑む2年4カ月の大勝負",
+              "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003451/",
+              "source": "ITmedia NEWS"
+            }
+          ]
+        },
+        {
+          "headline": "Eight Sleep、ファームウェアアップデートで旧デバイス故障・無料交換対応",
+          "summary": "Eight Sleepユーザーから、アップデート適用後にデバイスが使用不可になったとの報告。同社は無料交換で対応。",
+          "why_it_matters": "IoT/ハードウェア企業のアップデート障害が顧客対応を迫った実例。エッジデバイスのファームウェア更新戦略の失敗コストと、ロールバック・段階的展開の重要性を再確認させる。",
+          "tags": [
+            "IoT",
+            "デバイス",
+            "信頼性"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "title": "Eight Sleep offers free replacements after update disables some of its older devices",
+              "url": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
+              "source": "TechCrunch"
+            }
+          ]
+        },
+        {
+          "headline": "Allstate保険、2週間に及ぶ大規模システム障害が継続",
+          "summary": "米保険大手Allstateがシステム障害に直面。従業員がRedditで技術サポートを求める状況が発生。",
+          "why_it_matters": "エンタープライズシステム大規模障害の可視化事例。金融・保険等ミッションクリティカルシステムの構築・冗長化・インシデント通信戦略の再評価材料。",
+          "tags": [
+            "障害",
+            "インシデント",
+            "エンタープライズ"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "title": "Allstate’s tech outage enters second week as some systems come back online",
+              "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+              "source": "TechCrunch"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI元Apple従業員、離職時に社用PCをコピー―両社が法廷闘争",
+          "summary": "OpenAIのハードウェア最高責任者タン・タン氏がApple退職直前に、社用PCと機密ファイルを私用PCにコピーしたとAppleが主張。両社の法廷闘争が継続。",
+          "why_it_matters": "大手テック企業間の知的財産紛争の具体事例。機密情報のコンプライアンス、エンジニアの転職時の対応ポリシー、会社支給デバイスの管理・検査が実務的争点になる。",
+          "tags": [
+            "法務",
+            "知的財産",
+            "人事"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "title": "Apple対OpenAIの法廷闘争で「OpenAIに転職した元従業員が仕事用Macを丸ごとコピーした」と主張",
+              "url": "https://gigazine.net/news/20261201-apple-escalates-openai-lawsuit-cloned-work-mac/",
+              "source": "GIGAZINE"
+            }
+          ]
+        }
+      ],
+      "quick_hits": [
+        {
+          "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+          "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+          "source": "TechCrunch",
+          "note": "Soket AI、インド投資家から2700万ドル調達、$200M以上の追加交渉中で27年に1兆パラメータAIモデル開発目指す"
+        },
+        {
+          "title": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
+          "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
+          "source": "TechCrunch",
+          "note": "Africa Loftyinc Capital、Alpha基金$60Mで初期段階スタートアップ投資開始"
+        },
+        {
+          "title": "夫「マイホーム欲しい」妻「今はいい」……夫婦の温度差、どう埋める　SUUMOの打開策は“理想の家生成AI”",
+          "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003587/",
+          "source": "ITmedia NEWS",
+          "note": "リクルート、SUUMO系の生成AIで理想の家を3分で描くアプリを無料提供、夫婦間の家づくり認識ギャップ解消事例も"
+        },
+        {
+          "title": "SES「エンジニアのミカタ」自己破産へ　Xで「経歴詐称」告発後、約2カ月で破綻",
+          "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003584/",
+          "source": "ITmedia NEWS",
+          "note": "SES『エンジニアのミカタ』、X上の経歴詐称指摘後約2カ月で自己破産"
+        },
+        {
+          "title": "Automattic’s troubles continue with more layoffs, sources say",
+          "url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+          "source": "TechCrunch",
+          "note": "Automattic、11月に30名超のレイオフ実施、10月に続く第2次削減"
+        }
+      ],
+      "ok": true,
+      "error": null,
+      "article_count": 14,
+      "dropped_topics": 0,
+      "truncated": false,
+      "unverified_numbers": [
+        "1兆"
+      ]
+    },
+    {
+      "id": "general",
+      "label": "一般ニュース",
+      "overview": "馬喰町駅での無差別殺人事件、共産党献金過去最高、原潜導入の憲法判断など、社会的関心の高いニュースが相次ぎました。",
+      "topics": [
+        {
+          "headline": "JR馬喰町駅で女性が線路に突き落とされ死亡、中国籍男を殺人容疑で捜査",
+          "summary": "東京都中央区のJR馬喰町駅で19歳大学生の女性がホームから線路に突き落とされて電車にはねられ死亡。中国籍の日本語学校留学生の男（20）を殺人容疑で現行犯逮捕。逮捕された男は「誰でもよかった」「ホームドアのない駅を選んだ」などと供述しており、警視庁が詳しい経緯を調べている。",
+          "why_it_matters": "駅での無差別暴力による死傷事件が社会の安全への不安を高め、ホームドア設置と駅の安全対策が急務となります。",
+          "tags": [
+            "犯罪",
+            "社会安全",
+            "駅"
+          ],
+          "importance": 5,
+          "sources": [
+            {
+              "title": "「死刑になれば母親に会える」馬喰町駅で逮捕の中国籍男　「抵抗されない」と女性狙う",
+              "url": "https://www.sankei.com/article/20261201-Q5PTODLMKFMOVGQLJRMY37YL64/",
+              "source": "はてブ 世の中",
+              "popularity": "41 users"
+            },
+            {
+              "title": "「ホームドアの設置がない駅を選んだ。女性なら誰でもよかった」JR馬喰町駅女性突き落とされ死亡事件　中国籍の日本語学校留学生の男（20）を殺人容疑で捜査　警視庁 | TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3123438",
+              "source": "はてブ 世の中",
+              "popularity": "5 users"
+            },
+            {
+              "title": "馬喰町駅で死亡の女性は19歳大学生　容疑者「誰でもよかった」 | 毎日新聞",
+              "url": "https://mainichi.jp/articles/20261201/k00/00m/040/043000c",
+              "source": "はてブ 世の中",
+              "popularity": "23 users"
+            },
+            {
+              "title": "馬喰町駅で死亡の女性は19歳大学生　容疑者「誰でもよかった」（毎日新聞） - Yahoo!ニュース",
+              "url": "https://news.yahoo.co.jp/articles/24a72f9aa51284db7bfb9d60c98e2585a9266660",
+              "source": "はてブ 世の中",
+              "popularity": "67 users"
+            }
+          ]
+        },
+        {
+          "headline": "共産党への個人献金が過去最高15.6億円、機関紙発行継続の募金が影響",
+          "summary": "共産党中央委員会への昨年1年間の個人献金が前年の2.2倍で、過去最高の15億6585万円に。機関紙「しんぶん赤旗」の発行を継続するために呼びかけた「赤旗10億円募金」が影響。都道府県委員会や地区委員会への献金を含めると約80億円になるとみられる。",
+          "why_it_matters": "政治資金の流れが可視化される中、政党の財政運営と市民からの支持の実態を把握する手がかりとなります。",
+          "tags": [
+            "政治資金",
+            "政党",
+            "献金"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "共産党への個人献金が過去最高15億円　地方含め80億円か　8千万円の土地遺贈の党員も",
+              "url": "https://www.sankei.com/article/20261201-CRNBDNJ4TNE5PKX53SGB6DGNHQ/?outputType=asynd",
+              "source": "はてブ 世の中",
+              "popularity": "48 users"
+            }
+          ]
+        },
+        {
+          "headline": "小泉防衛相、原子力潜水艦の導入は憲法違反ではないと認識を示す",
+          "summary": "小泉進次郎防衛相は参院外交防衛委員会で、年内の安全保障関連3文書改定で焦点となっている原子力潜水艦の導入について、憲法違反ではないとの認識を示した。",
+          "why_it_matters": "防衛戦略の転換に伴う政治・法的判断が示された局面であり、国防政策の今後の方向性に影響します。",
+          "tags": [
+            "防衛",
+            "憲法",
+            "原潜"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "【速報】原潜導入は憲法に違反せずと防衛相",
+              "url": "https://www.47news.jp/15313051.html",
+              "source": "はてブ 世の中",
+              "popularity": "98 users"
+            }
+          ]
+        },
+        {
+          "headline": "日本の「書道」がユネスコ無形文化遺産に登録、国内24件目",
+          "summary": "ユネスコの政府間委員会は、筆や墨、すずりなどを使って漢字や仮名を伝統的な筆遣いや技法で手書きする日本の「書道」を無形文化遺産に登録することを決定。国内24件目の登録となる。",
+          "why_it_matters": "日本文化の国際的な認知と保護が進み、伝統芸能の継承と文化発信の重要性が改めて認識されます。",
+          "tags": [
+            "文化遺産",
+            "日本文化",
+            "ユネスコ"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "【速報中】日本の「書道」 無形文化遺産に登録決定 ユネスコ",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261201de84167",
+              "source": "NHK 主要"
+            },
+            {
+              "title": "「書道」のユネスコ無形文化遺産への登録が決まる　国内で24件目",
+              "url": "http://www.asahi.com/articles/ASVD124R4VD1UCVL02SM.html?ref=rss",
+              "source": "朝日新聞"
+            }
+          ]
+        },
+        {
+          "headline": "バス・タクシー運転手へのカスハラ対策、乗車拒否が可能に",
+          "summary": "国交省が約款を改正し、バス・タクシー運転手へのカスタマーハラスメントに対して、乗車拒否が可能になった。",
+          "why_it_matters": "サービス業の就労環境改善と利用者マナーの徹底が進む中、サービス提供者の権利保護と利用者側の責任が明確になります。",
+          "tags": [
+            "労働",
+            "ハラスメント",
+            "交通"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "バス・タクシーのカスハラ、乗車拒否が可能に　国交省が約款を改正",
+              "url": "http://www.asahi.com/articles/ASVD12WD2VD1ULFA003M.html?ref=rss",
+              "source": "朝日新聞"
+            }
+          ]
+        }
+      ],
+      "quick_hits": [
+        {
+          "title": "【一覧】2026年「新語・流行語大賞」年間大賞とトップテンは",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261201de84148",
+          "source": "NHK 主要",
+          "note": "2026年「新語・流行語大賞」年間大賞にフィギュアスケート選手ペアの愛称「りくりゅう」が選ばれた。"
+        },
+        {
+          "title": "海外アカウントで日本人装う体験談投稿が大量に 外国人差別も | NHKニュース",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261201de84134",
+          "source": "はてブ 世の中",
+          "popularity": "84 users",
+          "note": "海外SNSで日本人を装った体験談が9月ごろから大量投稿、AIで作成とみられ外国人差別も含む。"
+        },
+        {
+          "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "note": "Anthropic、暗号化技術に理論的な弱点があると報告するも、現在のセキュリティシステムには影響なし。"
+        }
+      ],
+      "ok": true,
+      "error": null,
+      "article_count": 45,
+      "dropped_topics": 0,
+      "truncated": false,
+      "unverified_numbers": []
+    }
+  ],
+  "collection_failures": [
+    {
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "error": "<unknown>:2:0: not well-formed (invalid token)"
+    }
+  ],
+  "stats": {
+    "collected": 276,
+    "unclassified": 33,
+    "classify_error": null
+  }
+}
