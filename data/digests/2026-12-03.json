@@ -1,0 +1,1064 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03 01:00 JST",
+  "lead": "エンタープライズから個人デバイスまで、セキュリティと基盤強化の重要フェーズ。",
+  "highlights": [
+    {
+      "category_id": "security",
+      "category_label": "セキュリティ",
+      "reason": "Django RCEはPythonで構築した本番基盤への直接的な侵害リスクで、あなたのインフラに最も近い脅威。",
+      "topic": {
+        "headline": "Django4Shellで RCE 脆弱性、CVE-2026-12482、複数バージョンが修正版リリース",
+        "summary": "Djangoの脆弱性が明らかになり、CVE-2026-12482 として追跡。GeoDjango フォーム検証を介したリモートコード実行が可能。6.1.4、6.0.11、5.2.20等の修正版がリリース。7つの脆弱性全体が修正されている。",
+        "why_it_matters": "Djangoは広く使われるPythonフレームワーク。RCE脆弱性は本番環境への直接的な侵害リスク。依存ライブラリのセキュリティアドバイザリ購読と段階的なアップデート計画が必須。",
+        "tags": [
+          "Django",
+          "Python",
+          "RCE"
+        ],
+        "importance": 4,
+        "sources": [
+          {
+            "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+            "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+            "source": "The Hacker News"
+          }
+        ]
+      }
+    },
+    {
+      "category_id": "security",
+      "category_label": "セキュリティ",
+      "reason": "エンタープライズネットワークの大規模脆弱性は、クリウド基盤のアクセス層となるため把握が必須。",
+      "topic": {
+        "headline": "HPE Networking COPに10.0最大深刻度の脆弱性21件、ハードコード認証情報含む",
+        "summary": "HPEのNetworking Central On-Premises（COP）に21件の脆弱性が確認され、うち2件は最大深刻度（10.0）。ハードコード認証情報（CVE未記載）と権限チェック欠如により、攻撃者は認証なしでアプライアンス全体を制御・機密データにアクセス可能。HPEは修正版をリリース。",
+        "why_it_matters": "エンタープライズネットワーク管理は多数の資産に接続する為、侵害時のスコープが大きい。クリティカル脆弱性の把握と迅速なパッチ適用が必須。",
+        "tags": [
+          "HPE",
+          "ネットワーク管理",
+          "パッチ必須"
+        ],
+        "importance": 4,
+        "sources": [
+          {
+            "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+            "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+            "source": "The Hacker News"
+          },
+          {
+            "title": "HPE warns of hardcoded credentials in Networking COP platform",
+            "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+            "source": "BleepingComputer"
+          },
+          {
+            "title": "「HPE Networking COP」に複数の脆弱性 - クリティカルが12件",
+            "url": "https://www.security-next.com/193627",
+            "source": "Security NEXT"
+          }
+        ]
+      }
+    },
+    {
+      "category_id": "cloud",
+      "category_label": "クラウド・インフラ",
+      "reason": "DuckDBによるAWSデータ分析の統一は、Terraformで構築するパイプラインの技術選択を大きく簡潔にする。",
+      "topic": {
+        "headline": "AWS、DuckDBを統一データ分析言語に採用—Athena・EMR・Redshiftで同一クエリ対応",
+        "summary": "AWSはAthena・Amazon EMR・Amazon Redshiftの3サービスでDuckDBを共通クエリ言語として採用。DuckDB ScalesはDuckDBによる大規模分散処理を実現。",
+        "why_it_matters": "エンジニアが異なるAWSデータサービス間でクエリを書き直す手間が消える。Terraform + Python開発環境と一貫性を持たせやすく、新規プロジェクトで技術選択が簡潔に。",
+        "tags": [
+          "データ分析",
+          "AWS",
+          "統一インターフェース"
+        ],
+        "importance": 4,
+        "sources": [
+          {
+            "title": "［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に",
+            "url": "https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html",
+            "source": "Publickey"
+          },
+          {
+            "title": "［速報］AWS、多数のDuckDBによる大規模分散処理を可能にする「DuckDB Scales」発表",
+            "url": "https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html",
+            "source": "Publickey"
+          }
+        ]
+      }
+    },
+    {
+      "category_id": "product",
+      "category_label": "プロダクト・ビジネス",
+      "reason": "AWSとOpenAIの共同体制強化により、あなたが選択するプラットフォーム戦略の方向性が確定する。",
+      "topic": {
+        "headline": "AWSとOpenAI、共同エンジニアリング体制「FDE」を展開へ",
+        "summary": "AWS re:Invent 2026のCEOキーノートで、AWSとOpenAIが協力してForward Deployed Engineering（FDE）を展開することを発表しました。",
+        "why_it_matters": "あなたがAWSを主要プラットフォームとする場合、OpenAIとの統合が一層深まることを意味します。今後のAWS・OpenAI連携機能や新サービスに注視する必要があります。",
+        "tags": [
+          "AWS",
+          "OpenAI",
+          "パートナーシップ"
+        ],
+        "importance": 4,
+        "sources": [
+          {
+            "title": "AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ",
+            "url": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
+            "source": "Publickey"
+          }
+        ]
+      }
+    },
+    {
+      "category_id": "ai",
+      "category_label": "AI・LLM",
+      "reason": "Amazon自社チップとErgoモデルは、AWS上の推論コスト構造が段階的に改善される信号で、Terraformで構築する際のコスト見通しが変わる。",
+      "topic": {
+        "headline": "Amazon、推論用Trainium3SRチップとErgoモデルで自社AI基盤を強化",
+        "summary": "AWSはre:Invent 2026でTrainium3SR推論システムとオープンモデル「Amazon Ergo」を発表。SRAMチップ搭載により最大2,200トークン/秒の推論速度を実現。同時にNvidia GPU 200万個を2028年末までに追加予定。",
+        "why_it_matters": "AWS利用者にとっては、Ergoによるコスト最適化パス（Nvidia依存軽減）と、カスタムチップによる推論コスト低下が段階的に進む。Terraformで基盤構築する際、将来のコスト見通しが変わる。",
+        "tags": [
+          "AWS",
+          "AI推論",
+          "カスタムチップ"
+        ],
+        "importance": 4,
+        "sources": [
+          {
+            "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
+            "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
+            "source": "The Decoder"
+          },
+          {
+            "title": "AWSからオープンモデル「Amazon Ergo」登場　ねらうは“中国の牙城”切り崩し？",
+            "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003612/",
+            "source": "ITmedia AI+"
+          }
+        ]
+      }
+    }
+  ],
+  "deep_dive": {
+    "category_id": "dev",
+    "category_label": "開発・エンジニアリング",
+    "headline": "モバイル AI の推論コスト・レイテンシ予算、設定が不可欠—従来指標との決別",
+    "sources": [
+      {
+        "title": "Article: Cost and Latency Budgets for Mobile AI Features: What Runs On-Device and What You Pay For",
+        "url": "https://www.infoq.com/articles/mobile-ai-cost-latency-budgets/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "source": "InfoQ"
+      }
+    ],
+    "background": "モバイルアプリにAI機能を組み込む際、従来は「ユーザー体験・エンゲージメント最優先」で、サーバー側の処理コストはほぼ無視されていました。しかし、OpenAI APIやClaudeなど従量課金型の推論サービスが標準化されたことで、API呼び出しのたびに課金が発生します。同時にレイテンシ（応答時間）がクラウド側に依存するため、自分たちだけでは制御できなくなりました。",
+    "concepts": [
+      {
+        "term": "推論コスト",
+        "explanation": "生成AIモデルにテキストや画像を入力して結果を得るのにかかる費用。トークン数や処理量に応じて課金される。"
+      },
+      {
+        "term": "レイテンシ予算",
+        "explanation": "ユーザーが許容できる最大応答時間。モバイルでは通常100～500ms程度。超過するとユーザー体験が低下する。"
+      },
+      {
+        "term": "オンデバイス推論",
+        "explanation": "AIモデルをスマートフォンやエッジデバイスのローカルで動作させること。APIコスト・ネットワークレイテンシがかからない代わり、モデルサイズが限定される。"
+      },
+      {
+        "term": "従量課金API（metered API）",
+        "explanation": "利用した分だけ課金されるクラウドサービス。入出力トークン数や実行時間に基づいて計算される。"
+      }
+    ],
+    "for_you": "あなたがTerraformでAWSインフラを構築し、Pythonで生成AI統合を進めている場合、Lambda関数を例に考えてください。エンドユーザーが多いサービスでBedrock APIやSageMaker推論を呼ぶたびに、同時実行数 × API呼び出し回数で月間コストが爆増する可能性があります。また、ネットワークレイテンシのため目標のレスポンス時間を達成できなくなるでしょう。設計段階でコスト・レイテンシの許容値を明文化し、どのリクエストをオンデバイス処理に振り分けるかを決めておく必要があります。",
+    "try_this": "今週、自分のプロジェクトで生成AIを使っている箇所（またはこれから組み込む箇所）を洗い出し、各々について「月単位の推定API呼び出し回数」「エンドユーザー数」「許容レスポンス時間」を記入した表を作成してください。その上で、LocalLLMやOllamaを試してオンデバイス版と従量課金API版の応答時間差を実測し、判定ロジック（例：「入力が短い ≧ 50文字でオンデバイス」）を設計してみましょう。",
+    "questions": []
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI・LLM",
+      "overview": "OpenAIがDotsをChatGPT Plusで利用可能にし月額費用を大幅削減。GoogleとMetaもAIエージェントで競争。建築設計やがん治療支援など、LLMの応用が産業・医療に広がる。",
+      "topics": [
+        {
+          "headline": "OpenAI、Dots AIエージェントをChatGPT Plusで月額20ドルで提供開始",
+          "summary": "OpenAIは、Dots AIエージェント（常時稼働するAIアシスタント）をChatGPT Plus（月額20ドル）ユーザーに提供開始。当初は月額100ドル超のProで展開していたが、今回コストを80ドル削減し、より多くのユーザーがアクセス可能に。欧州ではMetaやAnthropicより先行。",
+          "why_it_matters": "エージェント型AIが一般向け有料プランに入ることで、利用障壁が大きく下がる。将来的に仕事や日常業務へ組み込む企業が増える際、価格帯と機能セットが標準化の指標になる。",
+          "tags": [
+            "AIエージェント",
+            "OpenAI",
+            "価格戦略"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
+              "url": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+              "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "OpenAI just dropped the cost of Dots by $80 a month",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+              "source": "The Verge"
+            }
+          ]
+        },
+        {
+          "headline": "Google Deepmind、細胞反応予測モデル「Cellgemma」を公開—薬剤開発の実験を代替",
+          "summary": "Google DeepmindはCellgemmaを開発・公開。5億6400万以上の細胞状態で学習したGemma 4ベースのモデルで、特定の薬剤や免疫信号に細胞がどう反応するかを物理実験なしに予測。医療・生物学分野向け。",
+          "why_it_matters": "エンジニアは今後、タンパク質折り畳みのようにLLMベースの科学モデルが既存実験フローに統合される動きを見ておくべき。クラウド上でモデル活用する場合、推論コストやAPI設計の判断が変わる可能性がある。",
+          "tags": [
+            "医療AI",
+            "オープンモデル",
+            "生物学"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+              "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+              "url": "https://deepmind.google/models/gemma/cellgemma/",
+              "source": "Hacker News",
+              "popularity": "417 points"
+            }
+          ]
+        },
+        {
+          "headline": "Amazon、推論用Trainium3SRチップとErgoモデルで自社AI基盤を強化",
+          "summary": "AWSはre:Invent 2026でTrainium3SR推論システムとオープンモデル「Amazon Ergo」を発表。SRAMチップ搭載により最大2,200トークン/秒の推論速度を実現。同時にNvidia GPU 200万個を2028年末までに追加予定。",
+          "why_it_matters": "AWS利用者にとっては、Ergoによるコスト最適化パス（Nvidia依存軽減）と、カスタムチップによる推論コスト低下が段階的に進む。Terraformで基盤構築する際、将来のコスト見通しが変わる。",
+          "tags": [
+            "AWS",
+            "AI推論",
+            "カスタムチップ"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
+              "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "AWSからオープンモデル「Amazon Ergo」登場　ねらうは“中国の牙城”切り崩し？",
+              "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003612/",
+              "source": "ITmedia AI+"
+            }
+          ]
+        },
+        {
+          "headline": "Claude、MCPサーバから「Skills」機能提供—長時間タスク処理に対応",
+          "summary": "AnthropicはClaudeとClaude CodeでMCPサーバ連携を拡張。MCPサーバが「Skills」をClaudeに提供できるパブリックβ版を公開。同時に「Tasks」「Elicitation」機能を正式版としてリリース。MCPサーバとのインタラクティブな作業がより長時間対応可能に。",
+          "why_it_matters": "MCPプロトコルが単なる接続手段から、AIの機能拡張プロトコルに進化。エンジニアが独自MCPサーバを実装する際、スキル設計・タスク管理の実装パターンが重要になる。",
+          "tags": [
+            "Claude",
+            "MCP",
+            "AIエージェント"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "MCPサーバがスキルも提供する「Skills over MCP」　ClaudeとClaude Codeで何ができる？",
+              "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news074.html",
+              "source": "ITmedia AI+"
+            }
+          ]
+        },
+        {
+          "headline": "Sakana AI、チャットアプリをiOS・Android対応で無料公開",
+          "summary": "Sakana AIはSakana ChatのスマートフォンアプリをApp Store・Google Playで公開。日本・米国など8カ国・地域で利用可能。現在は無料で、今後有料プランも予定。",
+          "why_it_matters": "日本発のAI企業がモバイルでの一般向けサービス展開を進める。国内エンジニアにとって、ローカルAI利用と競争する商用AIの機能・ユースケースを追跡する参考材料になる。",
+          "tags": [
+            "Sakana AI",
+            "モバイル"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "title": "Sakana AIのAIチャットがスマホアプリに　無料で利用可能、有料プランも予定",
+              "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003655/",
+              "source": "ITmedia NEWS"
+            }
+          ]
+        }
+      ],
+      "quick_hits": [
+        {
+          "title": "高性能GPUを搭載したPC1台で複数人がローカルAIを使えるように「Open WebUI」を設定してみた",
+          "url": "https://gigazine.net/news/20261202-open-webui-multi-user/",
+          "source": "GIGAZINE",
+          "note": "高性能GPU搭載PCでOllama・Open WebUIを複数人で共有利用する実装例。ローカルAI環境構築のハンズオン記事。"
+        },
+        {
+          "title": "大規模言語モデルにコードを書かせて生成する画像は専用の画像生成AIが作る画像より有用だとの指摘",
+          "url": "https://gigazine.net/news/20261202-code-driven-ai-illustrations/",
+          "source": "GIGAZINE",
+          "note": "LLMが生成したコード駆動型ベクター画像は、専用の画像生成AIが作るビットマップ画像より有用との指摘。ユースケースによる使い分けの視点。"
+        },
+        {
+          "title": "Cloudflare Open-Sources Its Kitesurf Browser Engine for AI Agents",
+          "url": "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "source": "InfoQ",
+          "note": "Cloudflareが自社Rustブラウザエンジン「Kitesurf」をGitHubでOSS化。AIエージェント向けにChrome DevTools Protocolに対応、ローカルで動作。"
+        },
+        {
+          "title": "世界初の無料・データセンター不要・100％オープンなAIを構築する「CrowdGPT」、みんなのPCでアプリを実行してAIモデルの精度向上",
+          "url": "https://gigazine.net/news/20261202-crowdgpt/",
+          "source": "はてブ テクノロジー",
+          "popularity": "9 users",
+          "note": "データセンター不要な分散学習フレームワーク「CrowdGPT」が公開。ユーザー急増でサーバクラッシュ。ハイプ段階だが、エッジでのAI学習の可能性を示唆。"
+        },
+        {
+          "title": "AIエージェントの利用量・コスト、IDまでを一元管理　「Kong Konnect」に6つの新機能",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news040.html",
+          "source": "ITmedia AI+",
+          "note": "Kong Konnect、AIエージェント・MCPサーバの利用量・コスト・認証を一元管理できる新機能搭載。複雑化するAI環境の運用ニーズ対応。"
+        }
+      ],
+      "ok": true,
+      "error": null,
+      "article_count": 80,
+      "dropped_topics": 0,
+      "truncated": false,
+      "unverified_numbers": []
+    },
+    {
+      "id": "security",
+      "label": "セキュリティ",
+      "overview": "HPEのネットワーク管理製品に最大深刻度の脆弱性、Chrome 158が229件の脆弱性に対応。複数のデータ漏えい事件（京都銀行、ビューカード、Proliance Surgeons等）が相次いでいる。",
+      "topics": [
+        {
+          "headline": "HPE Networking COPに10.0最大深刻度の脆弱性21件、ハードコード認証情報含む",
+          "summary": "HPEのNetworking Central On-Premises（COP）に21件の脆弱性が確認され、うち2件は最大深刻度（10.0）。ハードコード認証情報（CVE未記載）と権限チェック欠如により、攻撃者は認証なしでアプライアンス全体を制御・機密データにアクセス可能。HPEは修正版をリリース。",
+          "why_it_matters": "エンタープライズネットワーク管理は多数の資産に接続する為、侵害時のスコープが大きい。クリティカル脆弱性の把握と迅速なパッチ適用が必須。",
+          "tags": [
+            "HPE",
+            "ネットワーク管理",
+            "パッチ必須"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+              "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+              "source": "The Hacker News"
+            },
+            {
+              "title": "HPE warns of hardcoded credentials in Networking COP platform",
+              "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+              "source": "BleepingComputer"
+            },
+            {
+              "title": "「HPE Networking COP」に複数の脆弱性 - クリティカルが12件",
+              "url": "https://www.security-next.com/193627",
+              "source": "Security NEXT"
+            }
+          ]
+        },
+        {
+          "headline": "Chrome 158でセキュリティ更新、229件の脆弱性に対応（クリティカル14件）",
+          "summary": "Googleは「Chrome 158」をリリース。229件の脆弱性を修正し、うち21件がクリティカル。最多は解放後メモリへのアクセス（Use-after-free）で101件。",
+          "why_it_matters": "Chromeは高シェアブラウザで大量ユーザーが毎日使う。多数のクリティカル脆弱性は攻撃対象になりやすく、自動更新設定の確認と早期適用が重要。",
+          "tags": [
+            "Chrome",
+            "ブラウザ",
+            "パッチ"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "Chrome 158 Update Patches 229 Vulnerabilities",
+              "url": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
+              "source": "SecurityWeek"
+            },
+            {
+              "title": "「Chrome」が脆弱性229件を修正 - 21件が「クリティカル」",
+              "url": "https://www.security-next.com/193637",
+              "source": "Security NEXT"
+            }
+          ]
+        },
+        {
+          "headline": "京都銀行で約1万人の個人情報漏えい、NTTデータのシステムが不正アクセス",
+          "summary": "京都銀行のウェブ消費者ローンシステムを構築・運用するNTTデータが不正アクセスを受け、申込者約1万人の氏名・住所等の個人情報が漏えい。先月30日にサービス利用を停止。",
+          "why_it_matters": "金融機関の第三者システムへの侵害は利用者信用失墜に直結。SIer等との委託先管理や侵害検知体制の実装が業界全体の課題。",
+          "tags": [
+            "金融",
+            "個人情報",
+            "第三者侵害"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "【速報】京都銀行で1万人超の個人情報漏えい　ウェブを使った消費者ローンの利用者、氏名や住所など（京都新聞） - Yahoo!ニュース",
+              "url": "https://news.yahoo.co.jp/articles/bc2060b0684d074f51c47e0f64d3bff300f8d8c8",
+              "source": "はてブ 世の中",
+              "popularity": "18 users"
+            }
+          ]
+        },
+        {
+          "headline": "ビューカード会員サイト「VIEW's NET」に不正アクセス、4838件の個人情報漏えい",
+          "summary": "JR東日本グループのビューカード会員サイト「VIEW's NET」が外部から不正アクセスを受け、顧客の氏名等4838件が漏えい。サービスは一時停止中。",
+          "why_it_matters": "会員向けWebサイトは定期的なアクセス対象で、セッション管理や入力値検証の不備は継続的な漏えいリスクになる。",
+          "tags": [
+            "クレジットカード",
+            "会員サイト",
+            "不正アクセス"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "ビューカード会員の個人情報4838件漏えい　会員サイト「VIEW's NET」に不正アクセス、サービス停止",
+              "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003639/",
+              "source": "はてブ テクノロジー",
+              "popularity": "29 users"
+            }
+          ]
+        },
+        {
+          "headline": "Proliance Surgeonsで169万人、Omni Insuranceで149万人がデータ漏えい",
+          "summary": "医療グループ Proliance Surgeons が Payouts King という攻撃者により169万人の個人データ流出を報告。同時期に保険会社 Omni Insurance も149万人の漏えいを公表。",
+          "why_it_matters": "医療と保険は機密性・規制上重要な個人データを保有。大規模漏えいは規制当局の是正指導や訴訟につながり、業界全体のコンプライアンス水準を高める。",
+          "tags": [
+            "医療",
+            "保険",
+            "大規模漏えい"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+              "url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+              "source": "SecurityWeek"
+            }
+          ]
+        },
+        {
+          "headline": "Django4Shellで RCE 脆弱性、CVE-2026-12482、複数バージョンが修正版リリース",
+          "summary": "Djangoの脆弱性が明らかになり、CVE-2026-12482 として追跡。GeoDjango フォーム検証を介したリモートコード実行が可能。6.1.4、6.0.11、5.2.20等の修正版がリリース。7つの脆弱性全体が修正されている。",
+          "why_it_matters": "Djangoは広く使われるPythonフレームワーク。RCE脆弱性は本番環境への直接的な侵害リスク。依存ライブラリのセキュリティアドバイザリ購読と段階的なアップデート計画が必須。",
+          "tags": [
+            "Django",
+            "Python",
+            "RCE"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+              "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+              "source": "The Hacker News"
+            }
+          ]
+        },
+        {
+          "headline": "Synology DSM の OAuth API に任意ファイル読み書き脆弱性 CVE-2026-120382",
+          "summary": "Synology の DSM と BeeStation OS に脆弱性 CVE-2026-120382 を確認。OAuth API でコマンド引数の区切り文字が不適切に無害化（CWE-88）されており、任意ファイルの読み取り・書き込みとサービス拒否が可能。セキュリティアドバイザリ Synology-SA-26:21 で更新と緩和策が案内された。",
+          "why_it_matters": "Synologyは個人向け・法人向けNASで機密ファイル保存に使われる。OAuth APIの脆弱性は認証前の攻撃も想定され、NASアクセス権限のない攻撃者からの侵害リスクが高い。",
+          "tags": [
+            "Synology",
+            "NAS",
+            "OAuth"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "Synology DSM の OAuth API の脆弱性 CVE-2026-120382 についてまとめてみた",
+              "url": "https://piyolog.hatenadiary.jp/entry/2026/12/02/114313",
+              "source": "piyolog"
+            }
+          ]
+        }
+      ],
+      "quick_hits": [],
+      "ok": true,
+      "error": null,
+      "article_count": 84,
+      "dropped_topics": 0,
+      "truncated": true,
+      "unverified_numbers": []
+    },
+    {
+      "id": "cloud",
+      "label": "クラウド・インフラ",
+      "overview": "AWS re:Invent 2026ではAIエージェント管理・実行・監視の一連の機能が発表され、マルチクラウド対応やクラウド外(オンプレ)へのAI展開が進展。データ分析ではDuckDBを統一言語に採用し、BigQueryではPDF処理と構造化データ変換の新機能がGA化。",
+      "topics": [
+        {
+          "headline": "AWS、AIエージェントをマルチクラウド・オンプレで検出・管理—Continuumとレジストリ拡張",
+          "summary": "AWSはAWS Continuum for agentsでAWS/Azure/Google Cloud上のすべてのAIエージェントを自動検出、AWS Agent Registryにはエージェントのリスク可視化と一元管理機能、AgentCoreには第三者製ガードレール・Ergoモデル・Strands Boxサンドボックス・コスト可視化を追加。",
+          "why_it_matters": "エンジニアは複数クラウド・エージェント数が増えるにつれ、どのエージェントが何をしているか把握できず、コスト・リスクが野放しになる。これらは可視化と統制を一度に実装でき、特にコスト可視化は従来SaaS比で重要。",
+          "tags": [
+            "AIエージェント",
+            "マルチクラウド管理",
+            "コスト・ガバナンス"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開",
+              "url": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
+              "source": "Publickey"
+            },
+            {
+              "title": "AWS builds for more ambitious agents",
+              "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+              "source": "AWS News Blog"
+            },
+            {
+              "title": "AWS Agent Registry now includes fleet view for centralized agent governance",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
+              "source": "AWS What's New"
+            },
+            {
+              "title": "Amazon Bedrock AgentCore runtime now supports Strands Box",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
+              "source": "AWS What's New"
+            },
+            {
+              "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+              "source": "AWS What's New"
+            },
+            {
+              "title": "Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/",
+              "source": "AWS What's New"
+            }
+          ]
+        },
+        {
+          "headline": "Anthropic Claude、AWSオンプレ・マネージドエージェント化で企業展開加速",
+          "summary": "Anthropic ClaudeはAWSのAI Factoriesをオンプレミスオプションで提供、顧客データセンターでの動作が可能に。同時にClause Managed Agents for Bedrockがプレビューで利用可能、AWS環境での完全管理型エージェント実行を提供。",
+          "why_it_matters": "エンジニアにとってClaudeはコスト・性能で選びやすいが、これまでクラウド限定だった。オンプレ対応でセキュリティ要件の強い業務や自社AI基盤に組み込みやすくなり、実装の選択肢が広がる。",
+          "tags": [
+            "LLM導入",
+            "オンプレミス",
+            "AI基盤"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "AWS is making Anthropic Claude available on-premises for the first time",
+              "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+              "source": "AWS What's New"
+            }
+          ]
+        },
+        {
+          "headline": "AWS、DuckDBを統一データ分析言語に採用—Athena・EMR・Redshiftで同一クエリ対応",
+          "summary": "AWSはAthena・Amazon EMR・Amazon Redshiftの3サービスでDuckDBを共通クエリ言語として採用。DuckDB ScalesはDuckDBによる大規模分散処理を実現。",
+          "why_it_matters": "エンジニアが異なるAWSデータサービス間でクエリを書き直す手間が消える。Terraform + Python開発環境と一貫性を持たせやすく、新規プロジェクトで技術選択が簡潔に。",
+          "tags": [
+            "データ分析",
+            "AWS",
+            "統一インターフェース"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に",
+              "url": "https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html",
+              "source": "Publickey"
+            },
+            {
+              "title": "［速報］AWS、多数のDuckDBによる大規模分散処理を可能にする「DuckDB Scales」発表",
+              "url": "https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html",
+              "source": "Publickey"
+            }
+          ]
+        },
+        {
+          "headline": "Google Cloud、BigQueryでPDF・構造化データ変換を新機能—RAG・分析パイプラインの統一化",
+          "summary": "BigQuery document AIはPDFの レイアウト認識パース・チャンキング・ベクトル保守をSQL内で実行。AI.AGG()関数は数百万行の非構造データ・マルチモーダル情報をSQL直接合成。",
+          "why_it_matters": "企業内のPDFや非構造データを外部サービス経由でなくBigQuery内で処理でき、データモーション・レイテンシ・コストが改善。LLM入力準備の手順が簡潔に。",
+          "tags": [
+            "BigQuery",
+            "生成AI活用",
+            "データ処理"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "Process your PDFs for scalable search and analytics with BigQuery document AI",
+              "url": "https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/",
+              "source": "Google Cloud Blog"
+            },
+            {
+              "title": "Turn unstructured data into structured SQL insights with BigQuery AI.AGG (now GA)",
+              "url": "https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/",
+              "source": "Google Cloud Blog"
+            }
+          ]
+        },
+        {
+          "headline": "Google Cloud、NATO制限ワークロード承認—防衛・公共セクタの主権性確保",
+          "summary": "Google Cloudがクラウド・AI サービスでNATO制限ワークロード向けの承認を取得。防衛省・公共機関・同盟軍事司令部向けのセキュリティ・コンプライアンス・デジタル主権基準を満たす。",
+          "why_it_matters": "エンジニアが防衛・公共セクタのAI導入に関わる場合、地域制限・データ主権要件をGCPで満たせる選択肢が増える。ただし詳細な制約・プロセスは別途確認が必要。",
+          "tags": [
+            "セキュリティコンプライアンス",
+            "公共向けクラウド"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "title": "Google achieves approval for NATO restricted workloads across cloud and AI services",
+              "url": "https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services/",
+              "source": "Google Cloud Blog"
+            }
+          ]
+        }
+      ],
+      "quick_hits": [
+        {
+          "title": "三菱UFJ銀行、VDIを2万5000台以上の\"従来型PC\"へ　利用者の約9割が「満足」した理由",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news031.html",
+          "source": "ITmedia エンタープライズ",
+          "note": "三菱UFJ銀行、VDI廃止・25,000台以上の従来型PCに移行—利用者満足度9割"
+        },
+        {
+          "title": "Google Cloud Next 2027 registration is officially open",
+          "url": "https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open/",
+          "source": "Google Cloud Blog",
+          "note": "Google Cloud Next 2027(4/13-15)登録開始—1/28までに申し込むと$1,099 USD"
+        },
+        {
+          "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
+          "source": "AWS What's New",
+          "note": "Ergoモデル、Bedrock AgentCoreのデフォルト設定対応"
+        },
+        {
+          "title": "Customers cite 319% ROI with Gemini in Google Security Operations",
+          "url": "https://cloud.google.com/blog/products/identity-security/customers-cite-319-percent-roi-with-gemini-in-google-security-operations/",
+          "source": "Google Cloud Blog",
+          "note": "Google Security Operationsで319% ROI—Gemini導入で調査時間削減"
+        }
+      ],
+      "ok": true,
+      "error": null,
+      "article_count": 26,
+      "dropped_topics": 0,
+      "truncated": false,
+      "unverified_numbers": [
+        "25000"
+      ]
+    },
+    {
+      "id": "dev",
+      "label": "開発・エンジニアリング",
+      "overview": "エンジニア向けフレームワークやツールの新版・新機能が相次ぐ。Rustの高速フレームワーク、型安全性を重視した開発環境、AIエージェント向けコード生成の課題が話題。",
+      "topics": [
+        {
+          "headline": "Laravel Rust ベータ版公開、PHP版比で18倍のスループット実現",
+          "summary": "PHPの人気フレームワーク Laravel の Rust 版が登場。ルーティング・認証・DB操作・キュー処理など PHP 版の大半の機能を備え、型システムで安全な設計を実現。",
+          "why_it_matters": "高速化が必須の基盤系マイクロサービスへの移行時に、Laravel の開発体験を維持しながら Rust の安全性とパフォーマンスを得られる選択肢が増える。設計パターンの再利用も可能になる。",
+          "tags": [
+            "Rust",
+            "フレームワーク",
+            "パフォーマンス"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "人気フレームワーク「Laravel」にRust版が登場、PHP版の18倍のスループット／型システムを生かした安全な設計。AI時代の開発も見据える",
+              "url": "https://forest.watch.impress.co.jp/docs/news/2161046.html",
+              "source": "はてブ テクノロジー",
+              "popularity": "97 users"
+            },
+            {
+              "title": "Laravel、Rust向けWebフレームワーク「Laravel Rust」のベータ版を公開 | gihyo.jp",
+              "url": "https://gihyo.jp/article/2026/12/laravel-rust",
+              "source": "はてブ テクノロジー",
+              "popularity": "9 users"
+            }
+          ]
+        },
+        {
+          "headline": "AIコード生成ツールが将来の開発オプションを消費、Kent Beck が警告",
+          "summary": "QCon San Francisco 2026 で Kent Beck は、AI コーディングツールが将来の開発の選択肢を従来より高速に消費すると指摘。機能と「futures」を区別し、交互にリファクタリングする必要があると提言。",
+          "why_it_matters": "AIエージェント導入時に設計の柔軟性が失われる可能性がある。コード生成の速度に依存する前に、アーキテクチャ設計の意思決定ポイントを明示的に保つ必要がある。",
+          "tags": [
+            "AI",
+            "コード生成",
+            "設計"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "QCon San Francisco 2026: Kent Beck on Features With Futures",
+              "url": "https://www.infoq.com/news/2026/12/qcon-sf-kent-beck-features/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+              "source": "InfoQ"
+            }
+          ]
+        },
+        {
+          "headline": "GitHub コマンドパレット全体刷新、5年のプレビュー期間を経て GA",
+          "summary": "GitHub のコマンドパレットが完全リビルドされ、一般公開。キーボード優先のナビゲーションと検索を実装。",
+          "why_it_matters": "日常的な GitHub 操作の効率が向上。CLI や Terraform 管理下でも Web UI の利便性が高まり、マルチツール環境での認知負荷が減る。",
+          "tags": [
+            "開発ツール",
+            "生産性",
+            "GitHub"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "title": "The GitHub command palette, rebuilt",
+              "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
+              "source": "GitHub Changelog"
+            }
+          ]
+        },
+        {
+          "headline": "コード生成の「知識ギャップ」、ドキュメント化されない暗黙知の取得不可—RAG の限界",
+          "summary": "Depop のコード生成担当者が RAG の限界を指摘。ドキュメント化されない「部族知識」は RAG では取得できず、コード品質と PR レビュー疲労に影響する。",
+          "why_it_matters": "AIツールに頼る前に、プロジェクト固有のパターンやルール・制約をドキュメント化・構造化する投資が不可欠。暗黙知が多いほど生成コードは信頼できない。",
+          "tags": [
+            "AI",
+            "RAG",
+            "ドキュメント"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "Presentation: Refreshing Stale Code Intelligence",
+              "url": "https://www.infoq.com/presentations/ai-coding-agents-repo-rules/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+              "source": "InfoQ"
+            }
+          ]
+        },
+        {
+          "headline": "モバイル AI の推論コスト・レイテンシ予算、設定が不可欠—従来指標との決別",
+          "summary": "モバイル業界が従来の「サービングコスト無視・エンゲージメント重視」から転換。従量課金 API による推論コストが支配的になり、レイテンシがチーム外制御に。予算設定と測定が開発フロー必須化。",
+          "why_it_matters": "AWS Lambda など従量課金インフラに生成AI を組み込む場合、単なる機能追加ではなく コスト・応答時間の許容値を事前に定義し、オンデバイス vs API の判定ロジックが実装設計の第一歩になる。",
+          "tags": [
+            "モバイル",
+            "AI推論",
+            "コスト"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "Article: Cost and Latency Budgets for Mobile AI Features: What Runs On-Device and What You Pay For",
+              "url": "https://www.infoq.com/articles/mobile-ai-cost-latency-budgets/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+              "source": "InfoQ"
+            }
+          ]
+        }
+      ],
+      "quick_hits": [
+        {
+          "title": "Epic Games brings Fortnite to Linux, but not SteamOS",
+          "url": "https://www.theverge.com/tech/1048679/epic-games-fortnite-linux-proton-anti-cheat",
+          "source": "The Verge",
+          "note": "Epic Games Launcher の新版で Windows Fortnite が Valve Proton 経由で Linux 対応に。ただし SteamOS はまだ。"
+        },
+        {
+          "title": "X・YouTube・Instagram・TikTok・Bluesky・Discordなどへの予約投稿・自動再投稿・コメントとDMの集中管理ができる「OpenPost」、GitHubのリリースやRSSから自動投稿するワークフロー機能や画像・動画エディターも搭載",
+          "url": "https://gigazine.net/news/20261202-openpost/",
+          "source": "GIGAZINE",
+          "note": "複数 SNS の投稿・DM を一元管理する OSS「OpenPost」。Docker + PostgreSQL でセルフホスト可能。GitHub リリース・RSS 自動投稿も。"
+        },
+        {
+          "title": "TinyGo 0.45.0",
+          "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+          "source": "Hacker News",
+          "popularity": "265 points",
+          "note": "TinyGo 0.45.0 リリース。組み込み・WebAssembly 向け Go コンパイラ。"
+        },
+        {
+          "title": "ty 1.0: an extremely fast Python type checker and language server",
+          "url": "https://astral.sh/blog/ty-1.0",
+          "source": "Lobsters",
+          "popularity": "63 score",
+          "note": "ty 1.0：超高速の Python 型チェッカー兼言語サーバ公開。"
+        },
+        {
+          "title": "Roc version 0.1.0, eight years in the making",
+          "url": "https://rtfeldman.com/roc-0.1.0",
+          "source": "Lobsters",
+          "popularity": "191 score",
+          "note": "Roc 言語 0.1.0、8年の開発期間を経てリリース。関数型言語の新参入。"
+        }
+      ],
+      "ok": true,
+      "error": null,
+      "article_count": 27,
+      "dropped_topics": 0,
+      "truncated": false,
+      "unverified_numbers": []
+    },
+    {
+      "id": "product",
+      "label": "プロダクト・ビジネス",
+      "overview": "AWSとOpenAIが協力体制を明確にし、メルカリやUberなどが生成AI・AIエージェント機能の実装・拡大を相次ぎ発表。Office製品のAIネイティブ化競争も激化しています。",
+      "topics": [
+        {
+          "headline": "AWSとOpenAI、共同エンジニアリング体制「FDE」を展開へ",
+          "summary": "AWS re:Invent 2026のCEOキーノートで、AWSとOpenAIが協力してForward Deployed Engineering（FDE）を展開することを発表しました。",
+          "why_it_matters": "あなたがAWSを主要プラットフォームとする場合、OpenAIとの統合が一層深まることを意味します。今後のAWS・OpenAI連携機能や新サービスに注視する必要があります。",
+          "tags": [
+            "AWS",
+            "OpenAI",
+            "パートナーシップ"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ",
+              "url": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
+              "source": "Publickey"
+            }
+          ]
+        },
+        {
+          "headline": "AWSがAIネイティブなOffice製品群を発表、既存ツールに対抗",
+          "summary": "AWSは「Quick Docs」（ワードプロセッサ）「Quick Sheets」（スプレッドシート）「Quick Slides」（プレゼンテーション）を発表。AIを前提に設計し、既存の生産性ツールのようなAI後付けではない設計を目指しています。",
+          "why_it_matters": "Office製品のAIネイティブ化は、業務フロー全体の変化につながります。Pythonやスクリプトで自動化してきた業務がUIレベルで実現される可能性があり、設計・自動化の判断基準が変わります。",
+          "tags": [
+            "AWS",
+            "AI製品",
+            "生産性ツール"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "AWSからAIネイティブなオフィススイート　「Quick Docs」「Quick Sheets」「Quick Slides」提供へ",
+              "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003640/",
+              "source": "ITmedia NEWS"
+            },
+            {
+              "title": "AWSが文書、表計算、スライド作成ツールを発表　AIエージェント前提の設計でOfficeに対抗か",
+              "url": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news025.html",
+              "source": "ITmedia エンタープライズ"
+            },
+            {
+              "title": "［速報］AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」発表",
+              "url": "https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html",
+              "source": "Publickey"
+            }
+          ]
+        },
+        {
+          "headline": "メルカリが「mercari0」でAIサービスの試験公開、トレカ価値判定など",
+          "summary": "メルカリはAI活用した新サービスを早期公開する「mercari0」（メルカリゼロ）を立ち上げ。第1弾として、トレーディングカードの価値や損益を確認できる「T by mercari0」と、AIが商品を提案する「Q by mercari0」のβ版提供を開始しました。",
+          "why_it_matters": "大型プラットフォームが生成AIをプロダクトに組み込む時の段階的な展開手法が参考になります。ベータ版で検証してから本格展開する戦略は、エンジニアリング組織の判断基準を示唆しています。",
+          "tags": [
+            "メルカリ",
+            "生成AI",
+            "プロダクト"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "メルカリ、AI使った新サービスをいち早く公開する「mercari0」始動　第1弾はトレカの価値を調べるツールなど",
+              "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003654/",
+              "source": "ITmedia NEWS"
+            }
+          ]
+        },
+        {
+          "headline": "Las VegasでUberが複数企業のロボタクシを統合利用可能に",
+          "summary": "Uberのアプリからロボタクシを呼び出せるようになり、Zoox、Waymo、Motionalのロボタクシが配車可能に。Motionalはハンドル操作なしの完全自動運転も実現しています。",
+          "why_it_matters": "複数のAVベンダーを統合するプラットフォーム戦略が進むなか、ディスパッチシステムの実装・インテグレーションの実例として参考になります。",
+          "tags": [
+            "自動運転",
+            "Uber",
+            "ロボタクシ"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "title": "You can now hail a robotaxi through Uber in Las Vegas",
+              "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
+              "source": "Ars Technica"
+            },
+            {
+              "title": "Motional goes driverless in Las Vegas",
+              "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+              "source": "TechCrunch"
+            }
+          ]
+        },
+        {
+          "headline": "Ora、AI向けウェブ対応に$75M調達、Google・Anthropic・OpenAIと協力",
+          "summary": "Ora はわずか6ヶ月で$435Mの評価額を獲得し、ウェブをAIエージェント向けに対応させるための$75M資金調達を実施。Google、Anthropic、OpenAIと協力しています。",
+          "why_it_matters": "AIエージェントが実用化する際の基盤技術（ウェブ標準・統合API）への投資が活発化しており、あなたがAIエージェントを設計・統合する際に参考となる技術動向です。",
+          "tags": [
+            "AI",
+            "エージェント",
+            "資金調達"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+              "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+              "source": "TechCrunch"
+            }
+          ]
+        }
+      ],
+      "quick_hits": [
+        {
+          "title": "CopilotアプリでWordもExcelも編集へ　Officeアプリはもう開かなくていいのか",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news028.html",
+          "source": "ITmedia エンタープライズ",
+          "note": "MicrosoftがCopilotアプリにWord・Excel・PowerPoint編集機能を統合。Word・Excelのみのアプリ起動が不要になる可能性。"
+        }
+      ],
+      "ok": true,
+      "error": null,
+      "article_count": 15,
+      "dropped_topics": 0,
+      "truncated": false,
+      "unverified_numbers": []
+    },
+    {
+      "id": "general",
+      "label": "一般ニュース",
+      "overview": "ウクライナ情勢の拡大懸念、肥満症薬の国内承認、スマートフォンデータ抽出の令状運用見直しなど、社会への影響が大きいニュースが続く。",
+      "topics": [
+        {
+          "headline": "米国務長官、ウクライナ戦争がNATO領土に拡大するリスクを警告",
+          "summary": "ブリュッセルのNATO首脳会議で、米国務長官ルビオ氏がウクライナ戦争がNATO領土内に広がる恐れについて懸念を表明。同盟国の間で敵対行動の拡大に対する警戒が高まっている。",
+          "why_it_matters": "地政学的緊張の増加は燃料・食糧価格に波及し、国内経済・生活コストに直結する可能性がある。",
+          "tags": [
+            "国際政治",
+            "NATO",
+            "ウクライナ"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "Rubio warns Ukraine war risks spreading into other countries",
+              "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC News"
+            }
+          ]
+        },
+        {
+          "headline": "肥満症飲み薬「オルホルグリプロン」が国内製造販売を認可",
+          "summary": "厚生労働省の専門家部会が、米国の製薬会社の日本法人による肥満症飲み薬の製造販売を認めることを了承。GLP-1受容体作動薬で、食欲を抑制する作用を持つ。",
+          "why_it_matters": "肥満関連疾患の治療選択肢が増え、医療費抑制と国民の健康改善に寄与する。",
+          "tags": [
+            "医療",
+            "GLP-1",
+            "薬承認"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "肥満症の飲み薬「オルホルグリプロン」国内での製造販売を了承",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261202de85345",
+              "source": "NHK 主要"
+            }
+          ]
+        },
+        {
+          "headline": "スマートフォンデータ抽出の令状請求、全国警察が当面見合わせ",
+          "summary": "最高裁がスマートフォンデータ抽出を捜査機関が行う前提での令状請求は認められないと判断したことを受け、警察庁が全国警察に対し令状請求を当面見合わせることを連絡した。",
+          "why_it_matters": "個人の通信プライバシー保護が強化される一方、捜査方法の見直しが急務となり、個人情報と公安のバランスを国民も問われることになる。",
+          "tags": [
+            "法律",
+            "プライバシー",
+            "捜査"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "【速報】警察庁、令状請求見合わせを全国に連絡",
+              "url": "https://www.47news.jp/15320877.html",
+              "source": "はてブ 世の中",
+              "popularity": "65 users"
+            }
+          ]
+        },
+        {
+          "headline": "中国がロンドン大使館のスタンガン違法所持問題で英国に猛反発",
+          "summary": "英外務省が駐英中国大使を呼び出した5月と7月の事案について、中国大使館の当局者・警備員が違法なスタンガンを所持していたことが報じられた。中国は英国の対応に「断固反対する」と表明。",
+          "why_it_matters": "英中関係の悪化は国際的な経済・技術交流に影響し、グローバル市場での不安定性につながる。",
+          "tags": [
+            "外交",
+            "英中関係",
+            "事件"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "在英中国大使館の違法スタンガン所持疑惑、中国が英の対応に猛反発",
+              "url": "https://www.afpbb.com/articles/-/3665339",
+              "source": "はてブ 世の中",
+              "popularity": "15 users"
+            }
+          ]
+        },
+        {
+          "headline": "イスラエル軍がヨルダン川西岸の入植者拠点6か所を撤去、教会襲撃相次ぎ対応",
+          "summary": "イスラエルがパレスチナ自治区ヨルダン川西岸の入植者拠点6か所の撤去を発表。西岸では教会などへの襲撃が相次ぎ、イスラエル政界から党派を超えた非難が上がっていた。",
+          "why_it_matters": "中東情勢の緊迫は原油価格や国際的な安全保障戦略に直結し、世界経済に波及する。",
+          "tags": [
+            "中東",
+            "イスラエル",
+            "パレスチナ"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "イスラエル、西岸の入植者拠点6か所撤去 教会襲撃相次ぎ異例の対応",
+              "url": "https://www.afpbb.com/articles/-/3665345",
+              "source": "はてブ 世の中",
+              "popularity": "9 users"
+            }
+          ]
+        }
+      ],
+      "quick_hits": [
+        {
+          "title": "物流拠点でのトラック積み込み 人型ロボット活用の実証実験",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261203de85367",
+          "source": "NHK 経済",
+          "note": "物流現場の人手不足対策として、AI搭載人型ロボットによるトラック積み込み実証実験を実施"
+        },
+        {
+          "title": "テレ東 外部サービス 不正アクセスで最大62万件余漏えい可能性",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261202de85339",
+          "source": "NHK 経済",
+          "note": "テレビ東京の外部メール配信サービスが不正アクセスを受け、最大62万件余りの個人情報漏えい可能性"
+        },
+        {
+          "title": "連合 春闘賃上げ方針決定に「賃上げ疲れ」企業も どう打開？",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261202de85307",
+          "source": "NHK 経済",
+          "note": "連合が2025年春闘で「6％を中心に5％以上」の賃上げ要求方針を決定、企業からは「賃上げ疲れ」の声も"
+        }
+      ],
+      "ok": true,
+      "error": null,
+      "article_count": 54,
+      "dropped_topics": 0,
+      "truncated": false,
+      "unverified_numbers": []
+    }
+  ],
+  "collection_failures": [],
+  "stats": {
+    "collected": 311,
+    "unclassified": 25,
+    "classify_error": null
+  }
+}
