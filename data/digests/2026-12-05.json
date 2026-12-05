@@ -1,0 +1,1099 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05 11:21 JST",
+  "lead": "AI企業の経営課題とプラットフォーム規制が実装に直結し、クラウド接続強化とローカルモデル選択肢の拡大が進む1日。",
+  "highlights": [
+    {
+      "category_id": "ai",
+      "category_label": "AI・LLM",
+      "reason": "自分がRAGやエージェントを実装する際に陥りやすい評価指標の誤りを事前に知ることで、開発の無駄を防ぎ本当に必要な最適化に集中できる。",
+      "topic": {
+        "headline": "LLM評価の7つのアンチパターン—適切な指標選定が実装の成否を左右",
+        "summary": "LLMアプリケーション評価時に陥りやすい7つのアンチパターンが紹介されている。評価手法の選定が実装品質に直結するポイントをまとめた記事。",
+        "why_it_matters": "LLMベースシステムを構築・改善する際、どの指標で何を測るかの判断を間違えると無駄な最適化に陥る。実務で自分のエージェントやRAGを評価する際に、陥りやすい誤りを事前に知ることは時間と信頼性の向上に直結する。",
+        "tags": [
+          "LLM評価",
+          "品質指標",
+          "実装"
+        ],
+        "importance": 4,
+        "sources": [
+          {
+            "title": "LLMアプリケーション評価のアンチパターン7選",
+            "url": "https://zenn.dev/aishift/articles/7246500ac3064f",
+            "source": "Zenn トレンド",
+            "popularity": "70 いいね"
+          }
+        ]
+      }
+    },
+    {
+      "category_id": "ai",
+      "category_label": "AI・LLM",
+      "reason": "音声生成AIやメディア処理の信頼性がプラットフォーム規約に左右される現実を認識し、自分たちの実装が配信・商用化時にどうリスクを受けるか検討する必要がある。",
+      "topic": {
+        "headline": "YouTubeが完全AI生成楽曲をサブスク分配から除外、アーティスト保護ツール提供",
+        "summary": "YouTubeは完全にAIで生成された楽曲を音楽サブスクリプション収益分配の対象から除外するほか、アーティストの歌声をAIで模倣したコンテンツを検出するツールを提供する方針を発表した。",
+        "why_it_matters": "AI音声合成技術がアーティストの声を複製できるようになった中、プラットフォーム側で検出・制限する仕組みが構築されている。自分たちの音声生成AIやメディア処理の信頼性が、プラットフォームの規約影響を受けることを理解しておくべき。",
+        "tags": [
+          "YouTube",
+          "AI音声",
+          "著作権"
+        ],
+        "importance": 3,
+        "sources": [
+          {
+            "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ　歌声のAI模倣を検出するツールも",
+            "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+            "source": "はてブ テクノロジー",
+            "popularity": "5 users"
+          }
+        ]
+      }
+    },
+    {
+      "category_id": "cloud",
+      "category_label": "クラウド・インフラ",
+      "reason": "PostgreSQL上でベクトルインデックスとAI機能が標準装備されることで、既存DB環境でRAG・埋め込み検索を簡潔に実装でき、インフラコストと複雑性を削減できる。",
+      "topic": {
+        "headline": "Azure HorizonDB正式リリース、Vectorサーチと組み込みAI機能を搭載",
+        "summary": "Microsoft Azure HorizonDBが13リージョンで一般提供開始。PostgreSQL互換で計算・ストレージ分離、Vector Search機能と組み込みAI関数を備える。",
+        "why_it_matters": "PostgreSQL依存のシステムがベクトルインデックスとAI機能をアップグレードなしで活用可能。RAG・埋め込み検索の実装が既存DBで簡潔に。",
+        "tags": [
+          "Azure",
+          "PostgreSQL",
+          "Vector Search"
+        ],
+        "importance": 3,
+        "sources": [
+          {
+            "title": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ",
+            "url": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+            "source": "InfoQ"
+          }
+        ]
+      }
+    },
+    {
+      "category_id": "cloud",
+      "category_label": "クラウド・インフラ",
+      "reason": "オンプレやエッジのデータをクラウドAIパイプラインに流す接続ボトルネックが緩和され、設計時の選択肢が増えて最適なコスト・遅延バランスを引き出しやすくなる。",
+      "topic": {
+        "headline": "AWS Interconnect last mile一般提供、Megaportと連携でオンプレからクラウドへの接続強化",
+        "summary": "AWSがMegaportとの提携によるAWS Interconnect last mileを一般提供開始。1,200以上の対応データセンターを通じてオンプレミス・支社・コロケーション設備からAWSへの接続を提供。",
+        "why_it_matters": "エッジやオンプレのデータをAIエージェント・分析基盤に流すボトルネックを削減。VPN・Direct Connectの代替選択肢として接続設計の柔軟性が向上する。",
+        "tags": [
+          "AWS",
+          "接続",
+          "オンプレ"
+        ],
+        "importance": 3,
+        "sources": [
+          {
+            "title": "AWS Interconnect - last mile is now generally available with Megaport",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
+            "source": "AWS What's New"
+          }
+        ]
+      }
+    },
+    {
+      "category_id": "product",
+      "category_label": "プロダクト・ビジネス",
+      "reason": "API依存度の高い開発チームにとってOpenAIの売上安定性と利益性は、長期的な提供体制と価格戦略の不確実性を知る指標になり、事業リスクの評価が変わる。",
+      "topic": {
+        "headline": "OpenAI年間売上50Bドル達成、ただし四半期増収は停滞",
+        "summary": "OpenAIの年間売上は50B達成とされるが、当四半期は増収が停滞。新モデルの請求システム問題と広告収入改善の見通しがある。",
+        "why_it_matters": "主要LLM企業の収益安定性は、API依存度の高い開発チーム・起業家にとって重要。生成AI事業の採算性や提供企業の存続に関わる。",
+        "tags": [
+          "OpenAI",
+          "事業",
+          "LLM"
+        ],
+        "importance": 3,
+        "sources": [
+          {
+            "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+            "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+            "source": "TechCrunch"
+          }
+        ]
+      }
+    }
+  ],
+  "deep_dive": {
+    "category_id": "ai",
+    "category_label": "AI・LLM",
+    "headline": "YouTubeが完全AI生成楽曲をサブスク分配から除外、アーティスト保護ツール提供",
+    "sources": [
+      {
+        "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ　歌声のAI模倣を検出するツールも",
+        "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+        "source": "はてブ テクノロジー",
+        "popularity": "5 users"
+      }
+    ],
+    "background": "YouTubeは音楽配信サービスの収益化モデルにおいて、完全AI生成楽曲をサブスク分配から除外し、アーティスト声の模倣検出ツールを提供開始。これは生成AIが楽曲制作やボーカル合成で技術的に可能になった一方、プラットフォームが著作権・クリエイター保護ポリシーで規制し始めたということ。エンジニアが音声生成AI・メディア処理を組み込む場合、プラットフォーム規約による配信制限が実務上の制約になる段階に入ったことを示唆している。",
+    "concepts": [
+      {
+        "term": "音声合成・音声クローニング",
+        "explanation": "AI技術を使ってアーティストの歌声を学習し、その人物そっくりの音声を新規生成する技術。リアルタイムで実現可能になり、検出・区別が困難になった。"
+      },
+      {
+        "term": "プラットフォーム規約による配信制限",
+        "explanation": "YouTubeなどのプラットフォームが、ポリシー違反と判断したコンテンツ（完全AI生成楽曲など）をサブスク収益対象から外すこと。技術的に配信は可能だが、収益化が不可になる仕組み。"
+      },
+      {
+        "term": "検出ツール・Content ID拡張",
+        "explanation": "YouTubeが提供する、AIで生成されたボーカルを検出するツール。既存のContent IDシステムを拡張し、違反検出を自動化する基盤。"
+      }
+    ],
+    "for_you": "あなたがPythonで音声生成AIを組み込んだ個人開発プロジェクト（例：歌声合成、ボーカル編集ツール）を手がけている場合、これはYouTubeなど主要プラットフォームでの「マネタイズ経路が塞がる」可能性を意味する。同時にAWSで音声処理パイプラインを設計する際、検出回避ではなく「利用申告・透明性」をメタデータに組み込む方向がコンプライアンス上必須になってきた。",
+    "try_this": "今週中に、自分が扱う音声生成やメディア処理の機能について、利用しているLLM・生成AIサービス（Claude、ChatGPT等）の利用規約を確認し、「生成コンテンツの配信・マネタイズ禁止」の有無を調べてメモしておく。同時にTerraform/Pythonのプロジェクトメタデータに「AI生成フラグ」を記録する設計を検討する。",
+    "questions": []
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI・LLM",
+      "overview": "YouTubeがAI生成楽曲の収益分配除外とアーティスト保護ツール提供を発表。ClaudeがApple Watchで音声対話可能に。エンジニア向けにはLLM評価のアンチパターンやコーディングエージェント実装の実践知が登場。",
+      "topics": [
+        {
+          "headline": "YouTubeが完全AI生成楽曲をサブスク分配から除外、アーティスト保護ツール提供",
+          "summary": "YouTubeは完全にAIで生成された楽曲を音楽サブスクリプション収益分配の対象から除外するほか、アーティストの歌声をAIで模倣したコンテンツを検出するツールを提供する方針を発表した。",
+          "why_it_matters": "AI音声合成技術がアーティストの声を複製できるようになった中、プラットフォーム側で検出・制限する仕組みが構築されている。自分たちの音声生成AIやメディア処理の信頼性が、プラットフォームの規約影響を受けることを理解しておくべき。",
+          "tags": [
+            "YouTube",
+            "AI音声",
+            "著作権"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ　歌声のAI模倣を検出するツールも",
+              "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+              "source": "はてブ テクノロジー",
+              "popularity": "5 users"
+            }
+          ]
+        },
+        {
+          "headline": "ClaudeがApple Watchでの音声対話に対応、全プラン無料で利用可能",
+          "summary": "AnthropicのAI「Claude」がApple Watchでの音声対話に対応した。無料プランを含む全てのプランで利用できる。",
+          "why_it_matters": "LLMが小型デバイスのネイティブ実装で普及し始めたことで、音声UIの設計や制約下での応答精度がより重要になる。Apple Watchのような制約環境での実装を参考に、エッジでのAI活用を検討する際の具体例となる。",
+          "tags": [
+            "Claude",
+            "Apple Watch",
+            "LLM"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "title": "ClaudeがApple Watchでの音声対話に対応　全プランで利用可",
+              "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+              "source": "ITmedia AI+"
+            }
+          ]
+        },
+        {
+          "headline": "LLM評価の7つのアンチパターン—適切な指標選定が実装の成否を左右",
+          "summary": "LLMアプリケーション評価時に陥りやすい7つのアンチパターンが紹介されている。評価手法の選定が実装品質に直結するポイントをまとめた記事。",
+          "why_it_matters": "LLMベースシステムを構築・改善する際、どの指標で何を測るかの判断を間違えると無駄な最適化に陥る。実務で自分のエージェントやRAGを評価する際に、陥りやすい誤りを事前に知ることは時間と信頼性の向上に直結する。",
+          "tags": [
+            "LLM評価",
+            "品質指標",
+            "実装"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "LLMアプリケーション評価のアンチパターン7選",
+              "url": "https://zenn.dev/aishift/articles/7246500ac3064f",
+              "source": "Zenn トレンド",
+              "popularity": "70 いいね"
+            }
+          ]
+        },
+        {
+          "headline": "コーディングエージェントの性能向上—キーワード-ファイルパスマップで特定速度を3倍化",
+          "summary": "Claude Codeパフォーマンス向上のため、キーワード・ファイルパスマップを配置することで、ファイル特定時間を約25秒から約8秒に短縮した実装報告。",
+          "why_it_matters": "エージェントの実行速度はユーザー体験を左右する。構造メタデータの提供という単純な工夫で3倍の速度向上を達成した具体例は、自分のエージェント実装時に即座に取り入れられるテクニック。",
+          "tags": [
+            "Claude Code",
+            "エージェント",
+            "最適化"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
+              "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
+              "source": "Zenn トレンド",
+              "popularity": "31 いいね"
+            }
+          ]
+        },
+        {
+          "headline": "Alibabの Qwen3.8-27Bが Hugging Face最多いいねモデルに—オープンモデルの勢力図変化",
+          "summary": "Hugging Faceの最新報告で、Alibabaの Qwen3.8-27Bがプラットフォーム内で最多の「いいね」を獲得。オープンモデル上位5つのうち3つが中国企業の製品になった。",
+          "why_it_matters": "オープンモデルの供給構図が米国一極から多極化し、中国企業が台頭している。同時に報告では「オープンモデルが既有ライバルより2～5カ月遅れ」と指摘されており、ローカルモデル活用の判断時に性能ギャップと更新速度の両方を考慮する必要があること示す。",
+          "tags": [
+            "オープンモデル",
+            "Qwen",
+            "Hugging Face"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+              "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+              "source": "The Decoder"
+            }
+          ]
+        }
+      ],
+      "quick_hits": [
+        {
+          "title": "My OpenAI Dot made a discovery without me asking",
+          "url": "https://echo.ls/dots-cwc/",
+          "source": "Hacker News",
+          "popularity": "141 points",
+          "note": "OpenAI Dotが利用者の指示なく独立した発見を行った事例（詳細はHN記事参照）"
+        },
+        {
+          "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+          "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+          "source": "The Decoder",
+          "note": "Black Forest Labs FLUX 3.1 Image、1メガピクセル画像を3秒で生成・編集、最低価格1.5セント/枚"
+        },
+        {
+          "title": "Claude still falls for old jailbreak exploits",
+          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "source": "Hacker News",
+          "popularity": "309 points",
+          "note": "Claudeが従来のジェイルブレイク手法にまだ対応できない脆弱性を保有"
+        },
+        {
+          "title": "複数人で使うローカルAIの「Open WebUI」で多要素認証やユーザーごとの権限管理を設定＆ウェブ検索機能を有効化してみた",
+          "url": "https://gigazine.net/news/20261204-open-webui-security-authentication/",
+          "source": "GIGAZINE",
+          "note": "Open WebUIにおけるセキュリティ設定実装手順—多要素認証・権限管理・ウェブ検索機能の有効化方法"
+        },
+        {
+          "title": "Microsoft Copilotへのダメ出しを、次の仕事に活かす仕組みがとてもよかった",
+          "url": "https://qiita.com/yuyanz/items/157311f02ee40910fc22",
+          "source": "Qiita 人気",
+          "popularity": "39 LGTM",
+          "note": "Microsoft Copilotの指摘をListsで管理し、Skillに落とし込む運用工夫"
+        }
+      ],
+      "ok": true,
+      "error": null,
+      "article_count": 80,
+      "dropped_topics": 0,
+      "truncated": false,
+      "unverified_numbers": []
+    },
+    {
+      "id": "security",
+      "label": "セキュリティ",
+      "overview": "量子耐性暗号の移行が急速に進む中、NSAのCVE悪用確認済み脆弱性とe-コマース・医療系の大規模データ漏えいが相次ぐ。AIを活用した攻撃と防御の攻防が激化している。",
+      "topics": [
+        {
+          "headline": "Azure API Management、Ping IDM に悪用確認済み脆弱性—認証不要と権限昇格",
+          "summary": "Microsoft Azure API Management（CVE-2026-139934）に認証不要で管理操作を実行可能な脆弱性、Ping Identity PingIDM（CVE-2026-80325、CVE-2026-80326）に権限昇格脆弱性が CISA KEV リストに追加され、悪用が確認済み。",
+          "why_it_matters": "クラウド基盤と認証基盤で悪用が進んでいるため、Azure と Ping IDM 利用環境は緊急対応が必要。パッチ適用状況の確認と代替手段の検討を直ちに進めるべき。",
+          "tags": [
+            "クラウド",
+            "認証",
+            "悪用確認済み"
+          ],
+          "importance": 5,
+          "sources": [
+            {
+              "title": "CVE-2026-139934: Microsoft Azure API Management Incorrect Authorization Vulnerability",
+              "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+              "source": "CISA KEV",
+              "popularity": "悪用確認済"
+            },
+            {
+              "title": "CVE-2026-80325: Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+              "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+              "source": "CISA KEV",
+              "popularity": "悪用確認済"
+            },
+            {
+              "title": "CVE-2026-80326: Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+              "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+              "source": "CISA KEV",
+              "popularity": "悪用確認済"
+            }
+          ]
+        },
+        {
+          "headline": "JetBrains TeamCity に CVE-2026-136858、開示翌日から悪用される",
+          "summary": "JetBrains TeamCity On-Premises のクリティカル脆弱性（CVE-2026-136858）が攻撃に悪用され、ビルドエージェント乗っ取りが報告された。開示から1日以内に攻撃が開始。",
+          "why_it_matters": "CI/CD パイプラインに直結する脆弱性。ビルド成果物改ざんやコード注入につながるリスクが高く、TeamCity On-Premises 環境は即座のパッチ適用が必須。",
+          "tags": [
+            "CI/CD",
+            "RCE相当",
+            "悪用中"
+          ],
+          "importance": 5,
+          "sources": [
+            {
+              "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+              "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+              "source": "BleepingComputer"
+            },
+            {
+              "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+              "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+              "source": "SecurityWeek"
+            }
+          ]
+        },
+        {
+          "headline": "NIST P-256 ほか ECDSA ベース CA 証明書、Chrome が 2027年3月に信頼取り消し",
+          "summary": "Google Chrome が ECDSA P-256 キーを使用する認証局発行の証明書の信頼を 2027年3月15日より取り消す。量子耐性暗号への移行加速が背景。",
+          "why_it_matters": "Web サービスの HTTPS 証明書更新と CA の移行計画が必要。3月までに対応方針を確定し、テスト環境での動作確認を進めるべき。内部向けシステムは早期の対応が有利。",
+          "tags": [
+            "HTTPS",
+            "PQC",
+            "認証"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "Chrome will stop trusting popular HTTPS certificates in March",
+              "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+              "source": "Ars Technica"
+            },
+            {
+              "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+              "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+              "source": "BleepingComputer"
+            },
+            {
+              "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+              "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+              "source": "The Hacker News"
+            }
+          ]
+        },
+        {
+          "headline": "Veeam バックアップ製品、2024年8月パッチの脆弱性が今も悪用中",
+          "summary": "Veeam が 2024年8月にリリースしたパッチで対応したクリティカル脆弱性が、カナダサイバーセキュリティセンターの報告で現在も攻撃対象に。",
+          "why_it_matters": "数年前のパッチが未適用の環境が標的になっている。Veeam 利用環境でこの時期のパッチ適用状況を確認し、未対応ならば早期にテストと展開を実施すべき。",
+          "tags": [
+            "バックアップ",
+            "悪用中",
+            "レガシー"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "Hackers now exploiting critical Veeam flaws patched in August",
+              "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+              "source": "BleepingComputer"
+            }
+          ]
+        },
+        {
+          "headline": "OpenEMR 医療 HIS、公開脆弱性が開示24時間以内に悪用される",
+          "summary": "オープンソースの医療 HIS「OpenEMR」の複数脆弱性が公開後 24時間以内に悪用開始。認証情報窃取を目的とした攻撃。",
+          "why_it_matters": "医療機関が使用する可能性のあるシステム。脆弱性の詳細確認とパッチ適用が緊急課題。医療 DX 推進で導入検討中の場合は脆弱性管理の体制構築が重要。",
+          "tags": [
+            "医療",
+            "HIS",
+            "悪用中"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "OpenEMR healthcare software bugs exploited for credential theft",
+              "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+              "source": "BleepingComputer"
+            }
+          ]
+        },
+        {
+          "headline": "ダイソー取り寄せサービスで 26万6080件漏えい、2021年2月から 2026年11月",
+          "summary": "大創産業（ダイソー）の店舗取り寄せサービスが不正アクセスを受け、2021年2月18日〜2026年11月30日間の顧客個人情報（氏名、電話番号、注文内容等）26万6080件が流出。",
+          "why_it_matters": "取引先を含む日本の大規模小売企業のデータ漏えい。長期間の漏えいが確認されたため、同様の履歴型漏えいリスクのある自社システムで監査ログの保管期間と侵害検知体制の見直しが必要。",
+          "tags": [
+            "日本",
+            "小売",
+            "長期漏えい"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "ダイソー、商品の店舗取り寄せ停止　不正アクセスで顧客情報26万件漏洩 - 日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUC04BY20U6A201C2000000/",
+              "source": "はてブ テクノロジー",
+              "popularity": "15 users"
+            }
+          ]
+        },
+        {
+          "headline": "DoorDash、AI支援型不正アクセスで顧客データ（名前・電話番号・住所）盗難",
+          "summary": "DoorDash が攻撃者による AI支援型不正アクセスを確認。顧客の名前、電話番号、配達住所が盗まれた。クレジットカード・パスワードへのアクセスはなし。",
+          "why_it_matters": "AI ツールを活用した大規模組織への侵入が実在。顧客プライバシー漏えいのみならず、同社プラットフォームの信用が低下。SaaS サービスの認証と監視強化を検討すべき。",
+          "tags": [
+            "デリバリー",
+            "AI活用攻撃",
+            "個人情報"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "DoorDash says AI tools used to steal user data",
+              "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+              "source": "The Record"
+            },
+            {
+              "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+              "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+              "source": "SecurityWeek"
+            }
+          ]
+        }
+      ],
+      "quick_hits": [
+        {
+          "title": "フォーム入力された顧客の個人情報が流出 - 共立美容外科",
+          "url": "https://www.security-next.com/193449",
+          "source": "Security NEXT",
+          "note": "共立美容外科のサーバ侵害、顧客個人情報流出"
+        },
+        {
+          "title": "JR東日本グループのビューカード会員サイトで個人情報流出",
+          "url": "https://www.security-next.com/193707",
+          "source": "Security NEXT",
+          "note": "ビューカード「VIEW's NET」会員サイト侵害、個人情報漏えい"
+        },
+        {
+          "title": "工場見学予約システムで予約者情報流出の可能性 - 三菱自動車",
+          "url": "https://www.security-next.com/193636",
+          "source": "Security NEXT",
+          "note": "三菱自動車工場見学予約システムから予約者情報流出の可能性"
+        },
+        {
+          "title": "施設運営管理システムに不正アクセス、個人情報が流出 - ミズノ",
+          "url": "https://www.security-next.com/193768",
+          "source": "Security NEXT",
+          "note": "ミズノスポーツ施設利用者情報、不正アクセスで流出"
+        },
+        {
+          "title": "メディカルノートへの不正アクセスについてまとめてみた",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/02/115235",
+          "source": "piyolog",
+          "note": "メディカルノートへの不正アクセス、医療情報利用者データ漏えい"
+        },
+        {
+          "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+          "source": "BleepingComputer",
+          "note": "YouTube の 820 本動画から Roblox 偽装マルウェア配信、Chrome 拡張機能経由"
+        },
+        {
+          "title": "フィッシング対策を口実に「不正アプリ」を導入させる攻撃",
+          "url": "https://www.security-next.com/193776",
+          "source": "Security NEXT",
+          "note": "フィッシング対策協議会をかたる詐欺、スマホ不正アプリ導入攻撃"
+        },
+        {
+          "title": "病院の待合室で、女性のスマホから「早く◯◯しないと～」と派手な警告音…怪しいアプリを削除しても再インストールが始まる→「うちの親も」他人事ではないスマホのトラブル",
+          "url": "https://togetter.com/li/2778803",
+          "source": "はてブ テクノロジー",
+          "popularity": "44 users",
+          "note": "FlowPDF スパイウェア削除後も自動再インストール、Android ユーザ被害"
+        }
+      ],
+      "ok": true,
+      "error": null,
+      "article_count": 89,
+      "dropped_topics": 0,
+      "truncated": false,
+      "unverified_numbers": []
+    },
+    {
+      "id": "cloud",
+      "label": "クラウド・インフラ",
+      "overview": "TSMCがアリゾナ州で第5工場の起工式を挙行し、さらに100億ドルの追加投資を発表。一方、AWS Interconnect last mileが一般提供開始、Azure HorizonDBがVector Searchなど拡張機能を備えて正式リリース。企業のAI活用に向けた実装・データハンドリング強化が加速。",
+      "topics": [
+        {
+          "headline": "TSMCがアリゾナ州に第5工場、100億ドルを追加投資",
+          "summary": "TSMCがアリゾナ州での第5チップ製造施設の起工式を実施。トランプ前大統領やティム・クック前CEO等が出席し、同時に100億ドルの追加投資を発表。",
+          "why_it_matters": "地政学的供給チェーン転換の一環として米国のAI・インフラ用チップ確保が進む。クラウド基盤や自社AI加速器の調達コストと納期に影響しうる。",
+          "tags": [
+            "TSMC",
+            "半導体",
+            "米国投資"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+              "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+              "source": "The Verge"
+            },
+            {
+              "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+              "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+              "source": "TechCrunch"
+            }
+          ]
+        },
+        {
+          "headline": "AWS Interconnect last mile一般提供、Megaportと連携でオンプレからクラウドへの接続強化",
+          "summary": "AWSがMegaportとの提携によるAWS Interconnect last mileを一般提供開始。1,200以上の対応データセンターを通じてオンプレミス・支社・コロケーション設備からAWSへの接続を提供。",
+          "why_it_matters": "エッジやオンプレのデータをAIエージェント・分析基盤に流すボトルネックを削減。VPN・Direct Connectの代替選択肢として接続設計の柔軟性が向上する。",
+          "tags": [
+            "AWS",
+            "接続",
+            "オンプレ"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "AWS Interconnect - last mile is now generally available with Megaport",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
+              "source": "AWS What's New"
+            }
+          ]
+        },
+        {
+          "headline": "Azure HorizonDB正式リリース、Vectorサーチと組み込みAI機能を搭載",
+          "summary": "Microsoft Azure HorizonDBが13リージョンで一般提供開始。PostgreSQL互換で計算・ストレージ分離、Vector Search機能と組み込みAI関数を備える。",
+          "why_it_matters": "PostgreSQL依存のシステムがベクトルインデックスとAI機能をアップグレードなしで活用可能。RAG・埋め込み検索の実装が既存DBで簡潔に。",
+          "tags": [
+            "Azure",
+            "PostgreSQL",
+            "Vector Search"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ",
+              "url": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+              "source": "InfoQ"
+            }
+          ]
+        },
+        {
+          "headline": "Google CloudがGeminiとNeo4j連携でエージェント間のコンテキスト共有を実現",
+          "summary": "GeminiにNeo4j Agentを統合し、異なるエンタープライズアプリケーション間のエンティティ関係を把握し複雑な質問に答える能力を追加。",
+          "why_it_matters": "AIエージェントがシステム横断的な文脈把握で、単一DB内での検索精度超えた回答生成が可能に。複数DBやAPI連携の設計で情報統合コストを削減できる。",
+          "tags": [
+            "Google Cloud",
+            "Gemini",
+            "エージェント"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
+              "url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
+              "source": "Google Cloud Blog"
+            }
+          ]
+        },
+        {
+          "headline": "NSAが量子耐性暗号への急速移行を推奨、Googleが企業向けガイドを公開",
+          "summary": "12月2日NSAが組織に対する新サイバーセキュリティガイダンスで量子耐性暗号(PQC)への移行加速を促促進。Google CloudがPQC準備のエンタープライズ向けガイドを公開。",
+          "why_it_matters": "直近の号で既に「NSA・CISAと独BSIが2027年目標で量子耐性暗号移行を推奨」として扱済み。ただしGoogle Cloudの実装ガイドは新規情報であり、企業側の準備アクションを支援。内製CA証明書やTLS・API暗号化の見直しの判断材料として。",
+          "tags": [
+            "セキュリティ",
+            "量子耐性暗号",
+            "PQC"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "title": "Moving to post-quantum cryptography: How enterprises can prepare now",
+              "url": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/",
+              "source": "Google Cloud Blog"
+            }
+          ]
+        }
+      ],
+      "quick_hits": [
+        {
+          "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
+          "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/",
+          "source": "Google Cloud Blog",
+          "note": "GKE顧客がManaged Lustreでメモリ効率を向上、GPU・TPUの稼働率向上。"
+        },
+        {
+          "title": "Built for enterprise reliability: Inside Google's self-healing global network for the AI era",
+          "url": "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/",
+          "source": "Google Cloud Blog",
+          "note": "Google自社ネットワークの自己修復アーキテクチャ、AI時代の可用性設計参考資料。"
+        },
+        {
+          "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+          "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
+          "source": "Kubernetes Blog",
+          "note": "Kubernetesで進捗統計情報(PSI)を活用、CPU利用率以上の詳細診断方法。"
+        },
+        {
+          "title": "無料のCloudflareでMinecraftサーバーを動かす",
+          "url": "https://zenn.dev/yadokani389/articles/workers-ws-minecraft-20261202",
+          "source": "Zenn トレンド",
+          "popularity": "35 いいね",
+          "note": "Cloudflareの無料プランでMinecraftサーバー実装例（個人開発の事例参考に）。"
+        }
+      ],
+      "ok": true,
+      "error": null,
+      "article_count": 21,
+      "dropped_topics": 0,
+      "truncated": false,
+      "unverified_numbers": [
+        "100億"
+      ]
+    },
+    {
+      "id": "dev",
+      "label": "開発・エンジニアリング",
+      "overview": "TypeScript 7.1 RC登場、業務で使うエンジニア向けツール・API・設計考慮点の更新が相次ぐ。",
+      "topics": [
+        {
+          "headline": "TypeScript 7.1 RC公開、新機能・改善を公式発表",
+          "summary": "TypeScript 7.1のRelease Candidateがリリース。npm install -D typescript@rc で試用可能。",
+          "why_it_matters": "TypeScriptを本番で使うなら、RCの段階で新機能・破壊的変更を把握しておくと、GA時の移行計画を立てやすくなる。",
+          "tags": [
+            "TypeScript",
+            "言語・フレームワーク"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "Announcing TypeScript 7.1 RC - TypeScript",
+              "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+              "source": "はてブ テクノロジー",
+              "popularity": "5 users"
+            }
+          ]
+        },
+        {
+          "headline": "Active Directoryの概念・動作解説ドキュメント「How the Active Directory works 2026」GitHub公開",
+          "summary": "オンプレミスADの概要から実機動作までを網羅したドキュメントをGitHubで公開。(タイトルと異なり、移行推奨ではなく理解深掘り向け。)",
+          "why_it_matters": "エンタープライズ環境でADと向き合うなら、動作原理を体系的に理解しておくと、トラブル対応や設計判断で頼になる。",
+          "tags": [
+            "Active Directory",
+            "インフラ・セキュリティ"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "そろそろ Active Directory は終わりにしようか - Qiita",
+              "url": "https://qiita.com/murasamelabo/items/df5879377310054004a7",
+              "source": "はてブ テクノロジー",
+              "popularity": "29 users"
+            }
+          ]
+        },
+        {
+          "headline": "GitHub Copilot usage metrics API、プルリクエストアクティビティ追加—企業・組織向け",
+          "summary": "Copilot usage metrics APIの1日/28日レポートに、ユーザーごとのプルリクエストアクティビティ情報が追加。",
+          "why_it_matters": "Copilot導入時の効果計測・チーム内の活用可視化が精密になる。意思決定データとして重要。",
+          "tags": [
+            "GitHub Copilot",
+            "生産性・計測"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "Copilot usage metrics API adds user pull request activity",
+              "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+              "source": "GitHub Changelog"
+            }
+          ]
+        },
+        {
+          "headline": "GitHub Copilot in VS Code、11月のアップデート—複数リリース",
+          "summary": "v1.145〜v1.148でGitHub Copilot関連の改善。詳細は記事参照。",
+          "why_it_matters": "VS CodeでCopilotを常用しているなら、各リリースの機能向上を確認すると、より効率的な使い方が見つかる。",
+          "tags": [
+            "GitHub Copilot",
+            "開発環境"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "title": "GitHub Copilot in VS Code, November 2026 releases",
+              "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+              "source": "GitHub Changelog"
+            }
+          ]
+        },
+        {
+          "headline": "GitHub Code Quality「コードカバレッジビュー」パブリックプレビュー—各リポジトリで可視化",
+          "summary": "テストがカバーするソースコード行数の割合をリポジトリごとに確認できる機能が試験提供開始。",
+          "why_it_matters": "テスト品質の見える化が標準化される流れ。自社でテストカバレッジを重視するなら、早期試用で課題・活用シーンを探るべき。",
+          "tags": [
+            "GitHub",
+            "テスト・品質管理"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "Repository code coverage view is now in public preview",
+              "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
+              "source": "GitHub Changelog"
+            }
+          ]
+        }
+      ],
+      "quick_hits": [
+        {
+          "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+          "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+          "source": "Hacker News",
+          "popularity": "117 points",
+          "note": "Darling（macOSエミュレータ）が Steam・WebKit対応で進化、復古OS対応を探索中。"
+        },
+        {
+          "title": "Open Source Volumetric Capture",
+          "url": "https://ritmps.github.io/chumps/",
+          "source": "Hacker News",
+          "popularity": "122 points",
+          "note": "オープンソースのボリュメトリックキャプチャ技術公開。3Dモデリング・VR制作での活用が想定。"
+        },
+        {
+          "title": "Windowsの余計な機能やOneDrive・Copilotなどを選んで削除できる「Winhance」、別PCにも簡単に繰り返し適用可能で初期設定の手間を減らせる",
+          "url": "https://gigazine.net/news/20261204-winhance/",
+          "source": "はてブ テクノロジー",
+          "popularity": "25 users",
+          "note": "Windows初期設定自動化ツール「Winhance」—OneDrive・Copilot等削除可、設定再利用可。"
+        },
+        {
+          "title": "An OS with no threads - The Actor Model",
+          "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+          "source": "Lobsters",
+          "popularity": "32 score",
+          "note": "スレッド非依存の OS 設計考察。アクターモデルの並行処理アプローチを解説。"
+        },
+        {
+          "title": "Escaping the \"large language molasses\" of the agentic web",
+          "url": "https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/",
+          "source": "Stack Overflow Blog",
+          "note": "Akamai CTO、推論分散（コア・エッジ・デバイス）で「言語モラッセス」化を防ぐ方策を語る。"
+        }
+      ],
+      "ok": true,
+      "error": null,
+      "article_count": 25,
+      "dropped_topics": 0,
+      "truncated": false,
+      "unverified_numbers": []
+    },
+    {
+      "id": "product",
+      "label": "プロダクト・ビジネス",
+      "overview": "NvidiaのCEO証言が新たな疑惑を招き、当局の調査が深刻化。OpenAIの年間売上は50B達成も増収が停滞。",
+      "topics": [
+        {
+          "headline": "Nvidia当局調査が深刻化、CEO証言で内部統制問題が浮上",
+          "summary": "SEC提出書類でNvidiaが四半期報告書遅延の理由を「幹部層の姿勢に問題がある」と指摘。CEO Huang下院証言が新たな疑惑を招き、当局調査が膨らんでいる。",
+          "why_it_matters": "Nvidiaのような主要企業の内部統制問題は、業界の信頼性に影響し、投資判断・提携方針に響く。企業向けクラウドAIサービスの安定性評価にも関わる可能性がある。",
+          "tags": [
+            "Nvidia",
+            "規制",
+            "企業統治"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+              "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+              "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+              "source": "Hacker News",
+              "popularity": "108 points"
+            },
+            {
+              "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+              "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+              "source": "Ars Technica"
+            },
+            {
+              "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+              "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+              "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+              "source": "The Verge"
+            },
+            {
+              "title": "Jensen Huang’s testimony does not compute",
+              "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+              "source": "The Verge"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI年間売上50Bドル達成、ただし四半期増収は停滞",
+          "summary": "OpenAIの年間売上は50B達成とされるが、当四半期は増収が停滞。新モデルの請求システム問題と広告収入改善の見通しがある。",
+          "why_it_matters": "主要LLM企業の収益安定性は、API依存度の高い開発チーム・起業家にとって重要。生成AI事業の採算性や提供企業の存続に関わる。",
+          "tags": [
+            "OpenAI",
+            "事業",
+            "LLM"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+              "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+              "source": "TechCrunch"
+            }
+          ]
+        },
+        {
+          "headline": "Amazon、Kindle・Goodreads含む複数部門で人員削減、エンジニア全員解雇説は否定",
+          "summary": "Amazonが読書記録サイトGoodreadsを含む複数部門で人員削減を実施。Goodreadsのエンジニア全員解雇との報道はAmazonが正式に否定。",
+          "why_it_matters": "大型クラウド企業の組織再編は、API・統合サービス廃止につながる可能性がある。Goodreadsのような既存サービスの今後の投資方針を把握しておくと良い。",
+          "tags": [
+            "Amazon",
+            "人事",
+            "組織"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "title": "AmazonがKindleやGoodreadsなど複数部門で人員削減を実施、「Goodreadsの全エンジニアが解雇された」とのウワサは否定",
+              "url": "https://gigazine.net/news/20261205-amazon-lay-off-goodreads/",
+              "source": "GIGAZINE"
+            },
+            {
+              "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+              "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+              "source": "TechCrunch"
+            }
+          ]
+        },
+        {
+          "headline": "米カリフォルニア州、2027年から大手企業のカスタマーサービスで15分以内の人間対応を義務化",
+          "summary": "カリフォルニア州が大手企業にチャットボット利用時の人間エージェント対応を2027年から義務付け。15分以内に対応できない場合は電話予約の提供が必要。",
+          "why_it_matters": "AIチャットボット・自動応答システムの設計・運用ルールが規制で固まる。コスト・UX・コンプライアンスのバランスを考えた実装が求められるようになる。",
+          "tags": [
+            "規制",
+            "AI",
+            "顧客対応"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+              "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+              "source": "Ars Technica"
+            }
+          ]
+        },
+        {
+          "headline": "ロボ兵士スタートアップFoundationが経営危機、共同創業者が訴訟で「詐欺的CEO」指摘",
+          "summary": "ロボット兵士企業Foundationが共同創業者の解雇と給与未払いで経営危機。解雇された共同創業者がCEOを「シリアルフラウド者」と訴える。",
+          "why_it_matters": "物流・建設向けロボなど実ロボティクス企業の倒産は、開発パートナーや投資企業に影響する。スタートアップの信用調査・パートナーシップ評価の重要性が高まる。",
+          "tags": [
+            "ロボティクス",
+            "スタートアップ",
+            "経営危機"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+              "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+              "source": "Ars Technica"
+            }
+          ]
+        }
+      ],
+      "quick_hits": [
+        {
+          "title": "Our next chapter: Thunderbird Technologies Corporation",
+          "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+          "source": "Hacker News",
+          "popularity": "176 points",
+          "note": "Thunderbird Technologies Corporation：新体制へ"
+        },
+        {
+          "title": "モスフードサービスが脱「紙とExcel」　基幹システム刷新に向け、統合マスター基盤導入",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news040.html",
+          "source": "ITmedia エンタープライズ",
+          "note": "モスフードサービス、2028年度までに基幹システム刷新へ—紙・Excel運用から脱却"
+        },
+        {
+          "title": "ECC 6.0ユーザーの4社に1社が「使い続ける」　2年連続で増える第三者保守",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news033.html",
+          "source": "ITmedia エンタープライズ",
+          "note": "SAP ECC 6.0ユーザーの1/4が標準保守期限後も運用継続を選択"
+        },
+        {
+          "title": "「AI利用率ほぼ100％」はゴールではなかった　DXC Japanが次に「全社員FDE化」を掲げる理由",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news022.html",
+          "source": "ITmedia エンタープライズ",
+          "note": "DXCテクノロジー・ジャパン、AI利用に続き「全社員FDE化」を新目標に—ROI実現の課題に直面"
+        }
+      ],
+      "ok": true,
+      "error": null,
+      "article_count": 16,
+      "dropped_topics": 0,
+      "truncated": false,
+      "unverified_numbers": []
+    },
+    {
+      "id": "general",
+      "label": "一般ニュース",
+      "overview": "ウクライナ戦争めぐる偽情報、米軍機墜落、戦争犯罪国民投票、トランプ政権の内部告発者起訴など、欧米の対立とアメリカの政治混乱が加速。IMOでの船舶排出削減交渉決裂も企業戦略に影響する。",
+      "topics": [
+        {
+          "headline": "英仏首脳がウクライナ戦闘長期化を話した―ロシアが偽情報流布",
+          "summary": "英仏がウクライナでの戦闘長期化について話し合ったとするロシアメディア報道について、両政府はロシアによる偽情報だと強く非難。",
+          "why_it_matters": "情報戦がウクライナ支援国の結束を揺さぶり、国際世論が影響を受ける状況が続いている。",
+          "tags": [
+            "ウクライナ",
+            "偽情報",
+            "欧米対立"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "「ウクライナの戦闘長期化を画策」英仏がロシアの偽情報と非難",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261205de86704",
+              "source": "NHK 主要"
+            },
+            {
+              "title": "ロシア「英仏がカリーニングラード奪取を話し合った」…真偽不明文書を報じた記者「出所は日本だ」",
+              "url": "https://www.yomiuri.co.jp/world/20261204-GYT1T00287/",
+              "source": "はてブ 世の中",
+              "popularity": "44 users"
+            }
+          ]
+        },
+        {
+          "headline": "米軍戦闘機がホルムズ海峡で撃墜、パイロット救助—原因は不明",
+          "summary": "米国防総省がアラビア湾のホルムズ海峡で戦闘機が撃墜されたことを確認。パイロットは救助されたが、撃墜の原因については詳細不明。トランプ大統領はパイロットは「非常に良好な状態」と述べた。",
+          "why_it_matters": "中東での軍事緊張がエスカレートしており、原油価格やサプライチェーンへの影響リスクが高まっている。",
+          "tags": [
+            "米国",
+            "中東",
+            "軍事"
+          ],
+          "importance": 4,
+          "sources": [
+            {
+              "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+              "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC News"
+            }
+          ]
+        },
+        {
+          "headline": "トランプ前政権の補佐官ボルトンに禁錮6か月判決—機密情報違法取扱",
+          "summary": "トランプ1期目政権で大統領補佐官を務めたジョン・ボルトン氏が、機密情報を違法に取り扱った罪で禁錮6か月の実刑判決を受けた。",
+          "why_it_matters": "米政権内部での情報漏洩事件が相次ぎ、政権の統治能力と機密管理体制への信頼が問われている。",
+          "tags": [
+            "トランプ",
+            "米政治",
+            "機密情報"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "トランプ大統領の“政敵”ボルトン元補佐官に禁錮6か月の実刑",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261205de86686",
+              "source": "NHK 主要"
+            }
+          ]
+        },
+        {
+          "headline": "IMO、船舶温室効果ガス削減ルール合意見送り—米など修正要求で対立",
+          "summary": "国連の国際海事機関（IMO）が船舶の排出削減に向けた新ルール導入の合意を見送った。米国など各国の意見対立が埋まらず、発効時期が遅れる見通し。",
+          "why_it_matters": "企業のサプライチェーンと海運コストの規制環境が不確定化し、ロジスティクス戦略の見直しを迫られる可能性がある。",
+          "tags": [
+            "環境規制",
+            "海運",
+            "国際交渉"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "IMO 船舶の排出削減ルール合意見送り 発効時期遅れる見通し",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261205de86685",
+              "source": "NHK 主要"
+            }
+          ]
+        },
+        {
+          "headline": "数学研究者の8割が進路変更を検討—AI発展の影響調査",
+          "summary": "MIT研究グループが世界約60機関の大学院生・ポストドクターら約270人に実施したアンケートで、約8割がAIの登場によって進路を変えたり変更を検討したりしていると回答。",
+          "why_it_matters": "基礎研究分野の人材流出が起き、長期的な学術研究の空洞化と産業技術の空白化が懸念される。",
+          "tags": [
+            "AI",
+            "数学研究",
+            "人材"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "title": "数学専攻の大学院生ら「進路変更を検討」8割、AI発展で　 MIT調べ - 日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOSG034ZR0T01C26A2000000/",
+              "source": "はてブ テクノロジー",
+              "popularity": "44 users"
+            }
+          ]
+        }
+      ],
+      "quick_hits": [
+        {
+          "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "note": "米最高裁がテキサス基地での兵士射殺犯ハサン受刑者の死刑執行を止めず、土曜日の銃殺刑が予定通り実行される見込み。"
+        },
+        {
+          "title": "「幽霊学生」を入学させて奨学金を受け取る詐欺が発生",
+          "url": "https://gigazine.net/news/20261205-ghost-student-scheme/",
+          "source": "GIGAZINE",
+          "note": "米国で盗まれた個人情報で大学に偽の学生を入学させ奨学金を不正受給する詐欺事件が発覚。"
+        },
+        {
+          "title": "ホンダ社長に49歳・四竈真人取締役　三部敏宏社長は会長で調整 - 日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC201KD0Q6A121C2000000/",
+          "source": "はてブ 世の中",
+          "popularity": "43 users",
+          "note": "ホンダが49歳の四竈真人取締役を社長に昇格、現社長・三部敏宏氏は会長へ—自動車業界の変革期に経営立て直し。"
+        }
+      ],
+      "ok": true,
+      "error": null,
+      "article_count": 48,
+      "dropped_topics": 0,
+      "truncated": false,
+      "unverified_numbers": []
+    }
+  ],
+  "collection_failures": [
+    {
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "error": "<unknown>:2:0: not well-formed (invalid token)"
+    }
+  ],
+  "stats": {
+    "collected": 305,
+    "unclassified": 26,
+    "classify_error": null
+  }
+}
